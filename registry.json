@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "2xko",
@@ -89,7 +89,7 @@
     {
       "id": "guilty-gear-strive",
       "name": "Guilty Gear -Strive-",
-      "gameVersion": "2.04",
+      "gameVersion": "2.05",
       "totalSizeBytes": 15025542,
       "logoPath": "guilty-gear-strive/logo.webp",
       "characterCount": 35,
