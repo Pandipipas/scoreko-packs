@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "2xko",
@@ -174,9 +174,9 @@
       "id": "street-fighter-6",
       "name": "Street Fighter 6",
       "gameVersion": "12.17.2026",
-      "totalSizeBytes": 17986466,
+      "totalSizeBytes": 18266050,
       "logoPath": "street-fighter-6/logo.webp",
-      "characterCount": 32,
+      "characterCount": 33,
       "palette": {
         "start": "#e6196b",
         "end": "#0077d6"
