@@ -32,6 +32,7 @@
     {"name": "Spider-Man", "slug": "spider-man", "dlc": false, "sizeBytes": 341724, "sha256": "90139a5513758a67bf8745384c17c964b0694199e5ae139a5cf844326a16c02d", "thumbSha256": "595f1bab5c4f13eac755117296668039f20c9b50f089a6f6bb24c087e407840c"},
     {"name": "Star-Lord", "slug": "star-lord", "dlc": false, "sizeBytes": 393706, "sha256": "799a5381a92f4e7e224c65f368c113bc6314be4d6ec9ebf108cf6f1cde137d22", "thumbSha256": "4adf6534d4ed3c80f814c1c575081871f407921dc3a4cedbc622edc7c7fffe2e"},
     {"name": "Storm", "slug": "storm", "dlc": false, "sizeBytes": 477608, "sha256": "d96f56f229acd3d85ee85c3a6d28c3347024b97161e49cd9e32180fd92693d01", "thumbSha256": "6d31e39656f89587092280f6a1512cd983c69813a83d11abd593080a14c768d1"},
+    {"name": "The Champion", "slug": "the-champion", "dlc": true, "sizeBytes": 205206, "sha256": "0d537d071eeee228b760941a20c31eb9a44f447c2c42ff2671c2b201c840e30d", "thumbSha256": "2038e0b732f196667da3d2afcaaa91377419fb19e59c534fa958d545bd69134a"},
     {"name": "Wolverine", "slug": "wolverine", "dlc": false, "sizeBytes": 391388, "sha256": "a5b44749e904e4d32f8058b3aab650df27c708517a9f150cbfb7ba3dd7987c88", "thumbSha256": "205d23a0b32585ae3bee567727d0fa6c102f6b78c5ad25d599580e90a5b05f0f"}
   ]
 }

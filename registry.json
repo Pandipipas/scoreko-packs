@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "2xko",
@@ -114,9 +114,9 @@
       "id": "marvel-tokon-fighting-souls",
       "name": "MARVEL Tōkon: Fighting Souls",
       "gameVersion": "1.005.000",
-      "totalSizeBytes": 10289138,
+      "totalSizeBytes": 10494344,
       "logoPath": "marvel-tokon-fighting-souls/logo.webp",
-      "characterCount": 21,
+      "characterCount": 22,
       "palette": {
         "start": "#ed1e25",
         "end": "#18aaf7"
