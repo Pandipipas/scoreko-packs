@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "2xko",
@@ -101,7 +101,7 @@
     {
       "id": "invincible-vs",
       "name": "Invincible VS",
-      "gameVersion": "12.08.2026",
+      "gameVersion": "12.17.2026",
       "totalSizeBytes": 22083668,
       "logoPath": "invincible-vs/logo.webp",
       "characterCount": 22,
