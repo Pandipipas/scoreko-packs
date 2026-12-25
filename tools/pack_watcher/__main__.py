@@ -163,10 +163,6 @@ def cmd_run(args: argparse.Namespace, repo_root: Path) -> int:
                 print(f"         -> upcoming (would open Draft PR): {desc}")
             continue
 
-        if prs_opened >= args.max_prs:
-            print(f"         -> skipped (reached --max-prs={args.max_prs})")
-            continue
-
         if live_github:
             reset_to_base(repo_root, base_branch=args.base_branch)
 
@@ -213,7 +209,6 @@ def build_parser() -> argparse.ArgumentParser:
     run_p = sub.add_parser("run", help="Scan packs for new game versions and characters")
     run_p.add_argument("--pack", default=None, help="Only inspect a single pack ID")
     run_p.add_argument("--dry-run", action="store_true", help="Report findings without writing or pushing")
-    run_p.add_argument("--max-prs", type=int, default=5, help="Maximum PRs to open/update per run")
     run_p.add_argument("--base-branch", default="main", help="Base git branch for PRs")
     run_p.add_argument(
         "--no-github",

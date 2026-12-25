@@ -14,10 +14,6 @@ on:
         description: "Preview findings without opening PRs or issues"
         type: boolean
         default: false
-      max_prs:
-        description: "Maximum PRs to open/update in a single run"
-        required: false
-        default: "5"
 
 permissions:
   contents: write
@@ -55,9 +51,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_PACK: ${{ inputs.pack }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
-          INPUT_MAX_PRS: ${{ inputs.max_prs || '5' }}
         run: |
-          args=(run --max-prs "$INPUT_MAX_PRS" --base-branch main)
+          args=(run --base-branch main)
           if [ -n "$INPUT_PACK" ]; then
             args+=(--pack "$INPUT_PACK")
           fi
