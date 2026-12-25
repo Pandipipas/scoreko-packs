@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "2xko",
@@ -161,7 +161,7 @@
     {
       "id": "rivals-of-aether-ii",
       "name": "Rivals of Aether II",
-      "gameVersion": "1.8.2",
+      "gameVersion": "1.8.2.1",
       "totalSizeBytes": 38335992,
       "logoPath": "rivals-of-aether-ii/logo.webp",
       "characterCount": 18,
