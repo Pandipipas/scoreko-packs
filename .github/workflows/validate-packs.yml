@@ -1,0 +1,31 @@
+name: Validate Packs
+
+on:
+  pull_request:
+    branches: [main, dev]
+  push:
+    branches: [main, dev]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install --upgrade pillow
+
+      - name: Validate packs and registry
+        run: python3 -m tools.pack_watcher validate
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v

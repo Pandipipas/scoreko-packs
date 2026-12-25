@@ -1,0 +1,38 @@
+{
+  "id": "invincible-vs",
+  "name": "Invincible VS",
+  "gameVersion": "12.08.2026",
+  "steamAppId": 2353060,
+  "palette": {
+    "start": "#f7d02c",
+    "end": "#00a6ed"
+  },
+  "defaultPair": {
+    "left": "invincible",
+    "right": "omni-man"
+  },
+  "characters": [
+    {"name": "Agent Spider", "slug": "agent-spider", "dlc": true, "sizeBytes": 238504, "sha256": "a3b9bd43dc16d150b42278e0cf911a4dd998ab97af6b24407e7489f84d07a766", "thumbSha256": "1478f8317affd1bfa9f952f13a08ba41a9414573babfae43552ac33f0aa80cbf"},
+    {"name": "Allen the Alien", "slug": "allen-the-alien", "dlc": false, "sizeBytes": 1326274, "sha256": "c0e2bb7146cfad333ba6d2e453424ad65177aee57db9932dc712551381c82c87", "thumbSha256": "640a457319e47fc13f9f5cd26250c6237f4c64bf538e706a5f85732207dd4523"},
+    {"name": "Angstrom Levy", "slug": "angstrom-levy", "dlc": true, "sizeBytes": 366864, "sha256": "9a1c474779b3527cdc38543833fade1ece8f33bcb3ec8ce39f7ba5fa7ab1f815", "thumbSha256": "8b73832fafbc4e254979ced1dcce616f1fa8c8155ff7a2833cff3204c6b215f1"},
+    {"name": "Anissa", "slug": "anissa", "dlc": false, "sizeBytes": 774316, "sha256": "d9286d9cae46cbd81528dd07de1904afde4a657d441dd46e1fdf5ac14c055a95", "thumbSha256": "411046008b81e03cc29e961abb3ed3cad4445168eb7e3b3e089241017e3fa26c"},
+    {"name": "Atom Eve", "slug": "atom-eve", "dlc": false, "sizeBytes": 1238524, "sha256": "a4ef1a786069dc46c32640d07793734d7c2da0e5e23a9ebb383899711de26037", "thumbSha256": "b704f27271826dc943e2f1d2f8d9db9181e84b5ef10b9e0c8ff0391d210c14ff"},
+    {"name": "Battle Beast", "slug": "battle-beast", "dlc": false, "sizeBytes": 2507016, "sha256": "d7498a140f743593ecfcd880a49e58ff6833eaaa635824c03b8a2c6569e55212", "thumbSha256": "f27634d35e9620a82c20cea753aae1fd90d754dc1ac87ed9b353604910fc84f2"},
+    {"name": "Bulletproof", "slug": "bulletproof", "dlc": false, "sizeBytes": 979000, "sha256": "36f82f11d1cf32913e799d99a6bddedd3a50afaa40dbbd8b2b5debb0d6f65f49", "thumbSha256": "3d97ef7d174055b327a97388529494610bda1e9c215caa06718acc141bc17c2d"},
+    {"name": "Cecil", "slug": "cecil", "dlc": false, "sizeBytes": 708538, "sha256": "100e1db36c91d7c9e41b98649a5651c6506b0eca479f1c478ac883af72dd5ad9", "thumbSha256": "31231be7f8a7deac44b043ff5dac0fb9de32f3fefaf3c48451a6f102e7d8f9a9"},
+    {"name": "Conquest", "slug": "conquest", "dlc": false, "sizeBytes": 1051428, "sha256": "d2153ba8ee45242f8358340618c00bca97a40be281982f27c0401a3d9d4fc952", "thumbSha256": "85b8f31ea889afbe1a336e537b46536e49973f081d61f1077f196a3e60da1e3a"},
+    {"name": "Dupli-Kate", "slug": "dupli-kate", "dlc": false, "sizeBytes": 912312, "sha256": "1c872683f42880c01b78323f1625eae6606f639a70c01a8f3f1d8c67b82b6f8a", "thumbSha256": "bb8e2298a266f94ac907059b6c4769aebdfcc118184cb4c16f4374bd645275b6"},
+    {"name": "Ella Mental", "slug": "ella-mental", "dlc": false, "sizeBytes": 1527466, "sha256": "e863240803d066f0b4420dc5370aeafe42c38f52a7409c555a68efdcc822afc7", "thumbSha256": "33abc867a0cb9932ea2d088d7ea5b02e4a54029cd0b4be215499232eb603b4b6"},
+    {"name": "Immortal", "slug": "immortal", "dlc": true, "sizeBytes": 141720, "sha256": "474921ae4adb654140372a14c47c81c9ef03c7fed805419a398f1c00e97be1c3", "thumbSha256": "0793053a258ccecc84b4bff4b2341f3710910b94f8d17cc3d527fc8d03fbc650"},
+    {"name": "Invincible", "slug": "invincible", "dlc": false, "sizeBytes": 1024076, "sha256": "3a211d3fdfa4dd17b8b2b6da4f70cbce36552804faf031ba0222fa621be90553", "thumbSha256": "b948f70f6dc4a5e63c7f79505fb1f5d32fb17b1e2e360a216f80c280ebcf5a03"},
+    {"name": "Lucan", "slug": "lucan", "dlc": false, "sizeBytes": 926426, "sha256": "042efc2cb7fb51a9e0627340cc64ab966634d6e6cf137155059a24457e35a62e", "thumbSha256": "648aad7f45f47bcf9a7d1f1fb5da079e9c44a4ddf0e09bad4a52c65b3002e365"},
+    {"name": "Monster Girl", "slug": "monster-girl", "dlc": false, "sizeBytes": 1795038, "sha256": "cbb73c58882f24169a26805d4a4d53fa89b01a6b24ca4deee5a95c825ac19953", "thumbSha256": "4856e0925ea89334a508a172f29d99ed31d34be8c7845a31465d57e9baca5d52"},
+    {"name": "Omni-Man", "slug": "omni-man", "dlc": false, "sizeBytes": 1160052, "sha256": "abc19b66fc1f518e89d90e629d6a96fa2a0d02982c2fdf79139109e2bb0f9777", "thumbSha256": "f468781513028303227947bf0b72f137c10446c0efc4f2485478480858ed784b"},
+    {"name": "Powerplex", "slug": "powerplex", "dlc": false, "sizeBytes": 1150926, "sha256": "800c965394bafb8a9f23504805691515afb5deb3f160733c8c989a0d8988105f", "thumbSha256": "bd8f11caa8b5b961202ad895252cc4e09c5e7239f2a2f94efbeba1990ab3fbb1"},
+    {"name": "Rex Splode", "slug": "rex-splode", "dlc": false, "sizeBytes": 1222518, "sha256": "29b5a64554aca821afb737e9b8d844370e0b3d352f09db3add9b10754f4fe7c7", "thumbSha256": "a3ee61d3ff3cb9a337bb850791837313a5ecb29cefcfe60a3e1776eda44a60e8"},
+    {"name": "Robot", "slug": "robot", "dlc": false, "sizeBytes": 986958, "sha256": "39134ea0b1c384f8e4dee638e1133b8692386cfafe4fd1ff299aaf791059cc35", "thumbSha256": "0017b3f058cf18b61a3a9fdeb5f271747cff74fcb266defd07fec2476112f141"},
+    {"name": "Thula", "slug": "thula", "dlc": false, "sizeBytes": 933478, "sha256": "b247c97adf7d6e16629cf96e9bb0489ad5a4bbec55c2895289df53c61fc49e51", "thumbSha256": "c84ec7986c691484f022e498c53c09f125bffc77a9abd6ca7fa29caadd453757"},
+    {"name": "Titan", "slug": "titan", "dlc": false, "sizeBytes": 945428, "sha256": "5abd81e4c80c226c918a34eaf6d87da5a95c67455b8e9dea10537469ba31e884", "thumbSha256": "c430a954f09b0e3aed7e8e81d47717ff8ac37fb2b4d998367ccb8fe0bbc2168e"},
+    {"name": "Universa", "slug": "universa", "dlc": true, "sizeBytes": 166806, "sha256": "2b9ea88b11110e37edd572ea637afe8cb4ff286bc431ef80d8b00e32f78df9aa", "thumbSha256": "8e7e33b650671337fced2ce30353345915bfe9924fa160073c40273e95b960c9"}
+  ]
+}

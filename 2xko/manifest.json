@@ -1,0 +1,33 @@
+{
+  "id": "2xko",
+  "name": "2XKO",
+  "gameVersion": "1.3.3b",
+  "palette": {
+    "start": "#cdf564",
+    "end": "#551ed8"
+  },
+  "defaultPair": {
+    "left": "ahri",
+    "right": "yasuo"
+  },
+  "characters": [
+    {"name": "Ahri", "slug": "ahri", "dlc": false, "sizeBytes": 372322, "sha256": "851b77a9c3970d9975c23f21245bee5b139dfa112bee76b4d005b3ed249302f4", "thumbSha256": "c858431bdf21de61efc529a20b4a598f3bc134f9ace9b41936d73501ff7eef2f"},
+    {"name": "Akali", "slug": "akali", "dlc": false, "sizeBytes": 350780, "sha256": "dd58e32c1e5e0fccfa027f1e84a85b94c9fb5c8467eaa3da174f10cacc8de73e", "thumbSha256": "8045671b4bea130f1873fb44a969cea3a720d1ab045b2490818022b5f6fe4caa"},
+    {"name": "Blitzcrank", "slug": "blitzcrank", "dlc": false, "sizeBytes": 432092, "sha256": "aad2ea86d377ffd484b37955826edb1338fdf011e14755ba8ded009a537a2a7a", "thumbSha256": "04978700ba49c699c37e1b311716990770381b17bce00a012f1151d76b7caef6"},
+    {"name": "Braum", "slug": "braum", "dlc": false, "sizeBytes": 638274, "sha256": "e76cf5c19e6ec251f6cf432b4b9b56b98e13372f78f56a3efb5ffbe3de741304", "thumbSha256": "53dfa7e223900ab9c0eb6345a159e126774037ed937f93b0334f966627e57c19"},
+    {"name": "Caitlyn", "slug": "caitlyn", "dlc": false, "sizeBytes": 269386, "sha256": "9c2695421b5667421ed9fa53dca82dc1c68db585110ca4713a936b627da38008", "thumbSha256": "ed92ab5ef6b3bec1fca4c6b2b4b32133a3753006fbc65d784b4959b7c49cb180"},
+    {"name": "Darius", "slug": "darius", "dlc": false, "sizeBytes": 360838, "sha256": "ef50758f0852f39ad1194be8c7d407eacff7243fe3077af6f7fc164b8d2dc548", "thumbSha256": "4aa4b4802bf6b626ec033bfa1e3d25d4c9eb98f850c4d1a7299fb7e409e7d369"},
+    {"name": "Ekko", "slug": "ekko", "dlc": false, "sizeBytes": 268118, "sha256": "ab3cbf840be50c5f0a4daf53cd8f91192b52a048ab2e0abd36a8070db067b766", "thumbSha256": "3bb5a0f50007993f11e50e1f773d1b70e5668d653a18ddbda2073e57fc10e863"},
+    {"name": "Illaoi", "slug": "illaoi", "dlc": false, "sizeBytes": 346720, "sha256": "65fba62a321d0f9607877d4ee1a3db81d01c7ccdf5ccf7418504011ae6e1e9e1", "thumbSha256": "c5271b48e6cc29b08e4fa19ac82f9796bfe0be4b843a62703974d78985bafeef"},
+    {"name": "Jinx", "slug": "jinx", "dlc": false, "sizeBytes": 380702, "sha256": "2dc233a53202efa04b517710ebc15268dee41aa757d3c85cb3b34234fa46bcf9", "thumbSha256": "cdb7f809d0761ed9348fccf00ffe3a0c580d5b207236b494e616d1159c63a6ee"},
+    {"name": "Lux", "slug": "lux", "dlc": false, "sizeBytes": 442052, "sha256": "18cfd4e400bf77034582d374e2387e9ddcf83440b18d6ecc0cd068fbacb74a2a", "thumbSha256": "a283416d08010e18491bb9f98f4e822c10483e571d3f40b8466ffde16583939d"},
+    {"name": "Samira", "slug": "samira", "dlc": false, "sizeBytes": 312496, "sha256": "f8cd67819a64fde92272ed4cd6f56ba4402ed86b5f9110166de0cc391beb62b6", "thumbSha256": "d7223c9650d52accc23adb047a9905235f0aa0be1a0da12fc91f5883dcff8636"},
+    {"name": "Senna", "slug": "senna", "dlc": false, "sizeBytes": 1218472, "sha256": "16a844680906d0c67cc704c0bf4e6debbff71342e78883e8e7b5dc504ff4bdea", "thumbSha256": "3da02c4a91ebfc32cc7fc5de20f427ee2b5fa0cb8feab2ddc0c9ed1dda446a91"},
+    {"name": "Sett", "slug": "sett", "dlc": false, "sizeBytes": 294574, "sha256": "5b6c32827d096384358f912a58f4ffb6eef5c2f74811ed78e7eaff7921fb54ca", "thumbSha256": "eb9ed88c04331e135696c345a1b487b85e1b3a702c9c7feccadc6890dd19d870"},
+    {"name": "Teemo", "slug": "teemo", "dlc": false, "sizeBytes": 341980, "sha256": "4ffa8525a108d5ca04e472ea603ba667b1f25079b2a9faf11676ed9abf2f16b8", "thumbSha256": "93082f99d5fb4f0f6efdc033d6f206a70c415499f2110cb0601c915f7c197cfe"},
+    {"name": "Thresh", "slug": "thresh", "dlc": false, "sizeBytes": 1943444, "sha256": "c495af2c325a4afd8368f5d370978c80e4f287f891e1b4ae99c6b3e23a1fb05a", "thumbSha256": "799e94d503793e8e0961e080cee7cd174414077d76a9d19fab400bf824cd2673"},
+    {"name": "Vi", "slug": "vi", "dlc": false, "sizeBytes": 332670, "sha256": "55db0391e49aa8c57b6d27dfcc949adad89ea47d5ecfb8609e357cd89417ac70", "thumbSha256": "ecf808c77e26860208be3307977fa252cc80422fc52b058890a3c80993260f17"},
+    {"name": "Warwick", "slug": "warwick", "dlc": false, "sizeBytes": 339768, "sha256": "621d3b776684ffd26b040be373bcc78dfa5be174d0eb61e8d530041107d880ee", "thumbSha256": "4f1c2d2efa13a7b939d5d051b75cfa6e888eaf3e17d7e82fbc169b501cd26f3a"},
+    {"name": "Yasuo", "slug": "yasuo", "dlc": false, "sizeBytes": 256606, "sha256": "784c6c0329a6c5eaf7d1e65f182b4ca5e1ed73c630df45a09421b27bfc81920d", "thumbSha256": "12597758e04c9178ad26c7ea2274f1b3775ab77a38bf3b71f0283e992a4e005f"}
+  ]
+}

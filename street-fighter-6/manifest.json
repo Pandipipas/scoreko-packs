@@ -1,0 +1,48 @@
+{
+  "id": "street-fighter-6",
+  "name": "Street Fighter 6",
+  "gameVersion": "12.17.2026",
+  "steamAppId": 1364780,
+  "palette": {
+    "start": "#e6196b",
+    "end": "#0077d6"
+  },
+  "defaultPair": {
+    "left": "ryu",
+    "right": "chun-li"
+  },
+  "characters": [
+    {"name": "A.K.I.", "slug": "a-k-i", "dlc": true, "sizeBytes": 561998, "sha256": "c2de4f3ab46a478b14dbfe8db61b4e075048d179eb84bf3f6e60f7e66bfb8e84", "thumbSha256": "3376e2b5d33807e350c3132d0530114af928e29c0362536ccf77d63b69d408e0"},
+    {"name": "Akuma", "slug": "akuma", "dlc": true, "sizeBytes": 683112, "sha256": "2dd970ea51070541aec1a3daaebaa84f870665d865dce360670c9f3f25ed3464", "thumbSha256": "dc1cd16e2608ebfb1d77b9f6a7ae5576968f38db87bd28aa8f6bdc967b33937c"},
+    {"name": "Alex", "slug": "alex", "dlc": true, "sizeBytes": 523412, "sha256": "41155353e34f94ff869ff17ce0f9ca91c1bace431c7b0283ce721b1cd416ef8e", "thumbSha256": "6b2c9bb505345801ef3eb772b92b59f56a8776723c09cc80f215bcb14567b814"},
+    {"name": "Arjun", "slug": "arjun", "dlc": true, "sizeBytes": 544492, "sha256": "8b46bfb1add296cf66aaae576d32b7da67b1c4b0c505c63cb65d4620f260d669", "thumbSha256": "83ce9fff675547fa85f5c5e25ddad2ea843a5a1956aaa390661e2972a989541b"},
+    {"name": "Bison", "slug": "bison", "dlc": true, "sizeBytes": 686972, "sha256": "f616028590f06c20978c0cd4658f678975e6b367d43005e9adf73652f954e6bc", "thumbSha256": "cba87fde147a2854d48b1c5b103affb2a433b7bca4375d89a7175965dae9e8e1"},
+    {"name": "Blanka", "slug": "blanka", "dlc": false, "sizeBytes": 630566, "sha256": "58d1add834ded49b4966ab411593c775344e7980e459aa27725f193c9f79e31b", "thumbSha256": "bda7ce7c1c15c1549dd47ece4312a16f7f1edb35c2069c3ea5ee387da869213d"},
+    {"name": "C-Viper", "slug": "c-viper", "dlc": true, "sizeBytes": 319286, "sha256": "0fd755db09e3f5fdaf7feb44ae4a894b7d09c04e3e76c948bbb15f0450a835c6", "thumbSha256": "d518b8add4c726808c634e5dbf1cb57ca468c84de62729a7b7e8d582f00efcc3"},
+    {"name": "Cammy", "slug": "cammy", "dlc": false, "sizeBytes": 359824, "sha256": "a461fa98189f12c6c670ffa8c4f620daca664ad008afcdbccba2aa9c02c2819c", "thumbSha256": "f011f65c72e23d6145e2c6744c0ce6674b66cbfff6ef13e7d7281c1cfdf75a7e"},
+    {"name": "Chun-Li", "slug": "chun-li", "dlc": false, "sizeBytes": 470472, "sha256": "ec671c67793f526d9a951d8f23e42896d5ede6b7b0ab66c434eaca9bcac63501", "thumbSha256": "dc6781952b6d4ea99596ff99ec5d0186d8ac54e659ab8c4a034016851e04c079"},
+    {"name": "Dee Jay", "slug": "dee-jay", "dlc": false, "sizeBytes": 463570, "sha256": "6b6125e41b8063387940ee928c3687c026339f022994dda910c0e1883e9ba308", "thumbSha256": "8e989735d7911c3ce27930beb4d26a90a84f403c115900d2275fbea030b94e2d"},
+    {"name": "Dhalsim", "slug": "dhalsim", "dlc": false, "sizeBytes": 721884, "sha256": "381976ace18b617961805cbe96cbc3516c59d99578f67251b4ddf994497f105f", "thumbSha256": "70dbb864a3e5851ee550100a45bfe614ccf316dbf3e1df8b7fa38348ca429048"},
+    {"name": "E. Honda", "slug": "e-honda", "dlc": false, "sizeBytes": 1546364, "sha256": "5d08f5206515591ebe9b8db946d50282257c4ebb13a26234fa9a0d5e13c6741d", "thumbSha256": "a4726df5602603b18889c26719552ccd641bc523674b6824a15b953f62d271c3"},
+    {"name": "Ed", "slug": "ed", "dlc": true, "sizeBytes": 408884, "sha256": "a72d7c5ec6962a8fa851dd2b33c0553e084bee04720eab60b6bd12722228f508", "thumbSha256": "e6616864b0b48c5c305843637e41fd9abd49b8a14e7416bce1b7ddd7e52d0e22"},
+    {"name": "Elena", "slug": "elena", "dlc": true, "sizeBytes": 454652, "sha256": "7bb3c257355ef0f7665b6d52301c132cbafc1a195c960ca63cd46164bd15b90a", "thumbSha256": "0cbd9f6e5785ed1705eef5ab4c14b2d73364e2eb312caef7f085b765581cd040"},
+    {"name": "Guile", "slug": "guile", "dlc": false, "sizeBytes": 309638, "sha256": "d42e2d563988d74ac3870d405b0206cda862b8d45f3277dae69e60ccd0c274b5", "thumbSha256": "eb940c0ae53572025a660d1129cad7b9405589dc6f67e158b795a567717e398e"},
+    {"name": "Ingrid", "slug": "ingrid", "dlc": true, "sizeBytes": 742610, "sha256": "bffad84f60a2238b1604b2521ca63cd06ea6f75a49f204d1cf75bb0619a56c7d", "thumbSha256": "391d3d6c138a148924a9e0a728b5a429b46894ff3d3d9618e35fb3e9e2f8ad8e"},
+    {"name": "JP", "slug": "jp", "dlc": false, "sizeBytes": 376562, "sha256": "eaac44270ffc8897e351ebc2ee58cac48f2a4eb43ccbd753ceb554b2866861da", "thumbSha256": "e7b3141cf2e8b84d0e88b43c582c808bf988ed39c60b1758c1c02de9dfa34276"},
+    {"name": "Jamie", "slug": "jamie", "dlc": false, "sizeBytes": 649178, "sha256": "e3351efa55067e94ac41f3d251a2ac429f63b0cdb3bdaadede620661623b8932", "thumbSha256": "cc9d476abcf31e3e21c02d4354016e3ae4049edc8ecb4df9c9a20eb1da2c79ec"},
+    {"name": "Juri", "slug": "juri", "dlc": false, "sizeBytes": 337990, "sha256": "766646d155a66ffc00f5f805b92d43b2e10a9bb09490eed8c00f027b703ec219", "thumbSha256": "c154eb22b834a892e4db3a1cad10694a4867e939857d0efbf935b7e7d3eb169c"},
+    {"name": "Ken", "slug": "ken", "dlc": false, "sizeBytes": 604934, "sha256": "c5551758d0b3543f3bf68193df5e16863a4651d1723d30bfa1e633fbddb42c1d", "thumbSha256": "f114009f3b5bea03fca2650ed0deeb2ffe024fbb3a4c799609192d40f844c1d0"},
+    {"name": "Kimberly", "slug": "kimberly", "dlc": false, "sizeBytes": 758486, "sha256": "4b8f070d9a7fd36371a9db8150e1ccdbc10376d73727f793028588bed8707196", "thumbSha256": "fdff7f38bf0fb3f1d81398332408713c692071b153e6f32afbd9b8793f96a438"},
+    {"name": "Lily", "slug": "lily", "dlc": false, "sizeBytes": 594314, "sha256": "52961de77f38c0931a25d6cfe8ef04d22d763cb2ae0034b219757b7bd2881839", "thumbSha256": "dc5dd7749b1b7e99b481cb98317686ae6a2e44f72eadbb2022a4dcbcbe0060d8"},
+    {"name": "Luke", "slug": "luke", "dlc": false, "sizeBytes": 482658, "sha256": "52b01bf20dc8d7c43dda81223b0ec32925a7a42354be5c2ecbc88c67343185fc", "thumbSha256": "d859b13cad2f1f925531fec25fbe314965e1727a633494cbc2a0dda72b3868b8"},
+    {"name": "Mai", "slug": "mai", "dlc": true, "sizeBytes": 545366, "sha256": "687efe783c35797491424ade8be4dedaa2551fd0ffb59b6a788358cf463d96ba", "thumbSha256": "db93d8d518ac459c42f35a86b9aea7edfffd47ef762b826ff9ed73a83b837da4"},
+    {"name": "Manon", "slug": "manon", "dlc": false, "sizeBytes": 452032, "sha256": "0d09f3a094624733a59df4399d952f3c3e710bbc43c1399051eb8b2f9ae81ab2", "thumbSha256": "c3c40c0c57f0afc6b8176153b9a0e256a6d49eee56af610b833b44e699a8c144"},
+    {"name": "Marisa", "slug": "marisa", "dlc": false, "sizeBytes": 422454, "sha256": "2ee98cdc4f24c93d242cbe05a3f351af4f77a0108edbbd3204755d1dc99d561a", "thumbSha256": "72bfd69f8e00b663f11fcd1d8bbd452b3c4ed1cfcf724191159e886eca179f4f"},
+    {"name": "Rashid", "slug": "rashid", "dlc": false, "sizeBytes": 839438, "sha256": "9fff022ef4bff1111ed82480b732239ecc5b59d63a748367026775b1b0590d33", "thumbSha256": "0f74ec518efc189771811e7cb49c61c6a5b2a88d87b13e25ba4221f894fc043f"},
+    {"name": "Ryu", "slug": "ryu", "dlc": false, "sizeBytes": 499724, "sha256": "9192065459fa9edc20f3100424908b97882e359cfe48598f23cfd564113c3eba", "thumbSha256": "ee9fdbac7342db3e25d459b8e510c6081c7a15e56e6fb1f7e242cadb0e9d8caa"},
+    {"name": "Sagat", "slug": "sagat", "dlc": true, "sizeBytes": 719600, "sha256": "7c83d8caf95aa1728688dae40ed9b4fbc46f04ccaf6b8c889103af9fafe8620f", "thumbSha256": "aeb966b4a8a1513274218d5b89f56655b0fe3a60a14bd76f64685f3340da36cc"},
+    {"name": "Terry", "slug": "terry", "dlc": true, "sizeBytes": 545270, "sha256": "622d7612f1e85ea1ceddedcc8c474b2cfdc5357957464bad63d9d56867bebb4b", "thumbSha256": "c2dfa29426be8131712da6039bf42ba74b16a3182007663181fc9c4d001293c6"},
+    {"name": "Yasmine", "slug": "yasmine", "dlc": true, "sizeBytes": 345512, "sha256": "8c7ecce3e54f9105120aae230e995d79473c31dd0e1bc56c3fe6a019b3e209b9", "thumbSha256": "471e89487be6f467c3f8aae258eb1a8872c8cb13b64ec296c2b6f617f1ba913f"},
+    {"name": "Zangief", "slug": "zangief", "dlc": false, "sizeBytes": 385212, "sha256": "a6b4474466f4e30efc8acb35253f9bfebb6d285383c7f598ca7f4efbe7a33d8f", "thumbSha256": "9ade2529e6ba9db50ef7b858c3681c3dfd6b0c457f1169c4d965fabc9993ccfe"}
+  ]
+}

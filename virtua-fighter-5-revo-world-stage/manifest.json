@@ -1,0 +1,36 @@
+{
+  "id": "virtua-fighter-5-revo-world-stage",
+  "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+  "gameVersion": "1.12",
+  "steamAppId": 3112260,
+  "palette": {
+    "start": "#1f4ea8",
+    "end": "#d6a53a"
+  },
+  "defaultPair": {
+    "left": "akira",
+    "right": "jacky"
+  },
+  "characters": [
+    {"name": "Akira Yuki", "slug": "akira", "dlc": false, "sizeBytes": 361500, "sha256": "1c6e2e0dca36558ff53d02228d009c37a2cf072b0deb24aa0452ff8f22f2604e", "thumbSha256": "77b3db5187cd75a130e669e20d59653ab31fd45587ed8488ba3338c920322374"},
+    {"name": "Aoi Umenokoji", "slug": "aoi", "dlc": false, "sizeBytes": 338106, "sha256": "a3b0a6f8e48fb305db3dd59a9240be744565518dcf159cfdb62ffd5c0c9462f2", "thumbSha256": "1d3625d23687ab3613efefa32f08dcfbcb6843e772733812c8f9e9b8121c11ca"},
+    {"name": "Brad Burns", "slug": "brad", "dlc": false, "sizeBytes": 167424, "sha256": "88a4635daa7a23bf363e006cb60b896004983be796db1ca69ac335860888406d", "thumbSha256": "ab087cdde060a0f7c2b1a57bf9f3361252646ae6fa29f61d7736d39776646cee"},
+    {"name": "Dural", "slug": "dural", "dlc": true, "sizeBytes": 167650, "sha256": "3783bf44a479c02623cf96ce24202be09e8d834996c6c1facaecb9c985f16678", "thumbSha256": "273fa3d47090046e7851803ce15ef426ca6ad1afd3905fbd6b4f8a3c00b0dc34", "banned": true},
+    {"name": "Eileen", "slug": "eileen", "dlc": false, "sizeBytes": 222468, "sha256": "f6177289bbf20b174fe5d6fda7bd7e13d283f0922f2f926f22efb950a880b7ed", "thumbSha256": "c38a6dc487ecc37887460bae16702838bd848209c5f2c3819bb5e7d732a4699b"},
+    {"name": "El Blaze", "slug": "el-blaze", "dlc": false, "sizeBytes": 234640, "sha256": "13b15fca1af6d4aa90995888e2ea19ea244cb3a0ec77982b4cd43e3b701d84cc", "thumbSha256": "44e52653f832ff9a6e4999be76e63090faab12d64e1cbbf45a55f5bb95bfb281"},
+    {"name": "Goh Hinogami", "slug": "goh", "dlc": false, "sizeBytes": 227372, "sha256": "c2470478008630febf0d28d6bb8bf3133905d6d7689f9ec15ef19b505ec25b46", "thumbSha256": "0e404895cb7ecdde6d4f05d6c4fe51ec3c6664b8c1b010744ad1cd7b58d8f640"},
+    {"name": "Jacky Bryant", "slug": "jacky", "dlc": false, "sizeBytes": 212368, "sha256": "7d461d1bf71037cfcd0d17741c2ca7467be473a475fb758ee6519e021eb226c9", "thumbSha256": "24ec95e72361989edb4bebb0646ddc751b9f5ada6380d927600e98328c3504be"},
+    {"name": "Jean Kujo", "slug": "jean", "dlc": false, "sizeBytes": 317444, "sha256": "2753cbc955cbe99dc0556bdeacbe02453fe25098dd25dcd19f205b1fd4d55d92", "thumbSha256": "20c41bceef42afb4c83cdf93cea44be62765cbad6de374f725e2f4e3c764623a"},
+    {"name": "Jeffry McWild", "slug": "jeffry", "dlc": false, "sizeBytes": 329636, "sha256": "46207826918d3093e58dbd45c92697e6d138bc0d869e8ef7739326c2c9a77066", "thumbSha256": "059fff8060b1192fc99cd50b1866b936793f763831f0479fd1bac91222e88611"},
+    {"name": "Kage-Maru", "slug": "kage-maru", "dlc": false, "sizeBytes": 233544, "sha256": "28504a72b1a5a25b4ac6e9c171cfa6c0c449db2d7245bdb05fc1584116080f9f", "thumbSha256": "2c6f31cb622833d3b3f7c8f57ebc46c6fba0b3f1917a6ac4836514204f7bb6d5"},
+    {"name": "Lau Chan", "slug": "lau", "dlc": false, "sizeBytes": 320542, "sha256": "191c2ad0af30ba9df2de46459a6396df24a24264cecadb723df4e02e6c521cbc", "thumbSha256": "c8f4b1ae27bc390601b41ae5f1c3629d8ec20f14e3dec2d81a288f0de57d0033"},
+    {"name": "Lei-Fei", "slug": "lei-fei", "dlc": false, "sizeBytes": 267894, "sha256": "f8f7ce70fa475bbe1de04ec7ffb2ff2bf4aad23ae14ecc1f907fdea64da6dd9a", "thumbSha256": "85b813d2409a94a7f995b37d74742b12f4f26c930773253a15cd057957037b5b"},
+    {"name": "Lion Rafale", "slug": "lion", "dlc": false, "sizeBytes": 293070, "sha256": "6df7be724f56a725618167a5ed40182b5c8a0918e9627694e795778f34202931", "thumbSha256": "c9732937995a1e54243e424a3c6df4efc63459f4cd5c947da84bca290cdf13fc"},
+    {"name": "Pai Chan", "slug": "pai", "dlc": false, "sizeBytes": 282952, "sha256": "388216febe31a804eda36a7c493aee22cf8eed03257f7e6cf4c4eb924303472a", "thumbSha256": "4917a529810c85c151392c702a1896c3c9d0f5afe4b17a386221934203fae680"},
+    {"name": "Sarah Bryant", "slug": "sarah", "dlc": false, "sizeBytes": 196908, "sha256": "80e3ec1eae2206b493c5f89fb99e918b786a1810ac29aed46e7a996de8ff6cb2", "thumbSha256": "4cfc8acb34eb3ddf41001158ecf0142d0ac80f6de8e0e2ea5e79a2cfcd97685a"},
+    {"name": "Shun Di", "slug": "shun", "dlc": false, "sizeBytes": 337046, "sha256": "e2e807da2ee7f5c393e6b57f6aec57f8f837bd1db1cdbe5a5cae3512b2fa90db", "thumbSha256": "6716393c689bce46524cf67ba9e93b4dab7851beefabe18ca40b10270bed5bbf"},
+    {"name": "Taka-Arashi", "slug": "taka-arashi", "dlc": false, "sizeBytes": 307106, "sha256": "935d5c67054ce42cbcc4f9c3839ed4ee165d2b37ac2ebce33961bf2db43b96a9", "thumbSha256": "68ed09e32a784ca5ca1de9c7e544c7259894333a31ec3c94fb7e5218508c574b"},
+    {"name": "Vanessa Lewis", "slug": "vanessa", "dlc": false, "sizeBytes": 221740, "sha256": "fe227c9be1e93a5d094f6dae244251e7913387cebaedc2c60f3bca6c722adec4", "thumbSha256": "17a9f31362ac273f266a585ceb6f7fb027803986ca53c7cbf64ba78583cf2e4d"},
+    {"name": "Wolf Hawkfield", "slug": "wolf", "dlc": false, "sizeBytes": 286730, "sha256": "f85fd0d24a022cb28ea5204758e1749aa6d2a3053361e9c17978c1edfd3f98ce", "thumbSha256": "d075717bf528b15ec6b82241d7eade51c764a95b22b08695bccb235aea40610e"}
+  ]
+}

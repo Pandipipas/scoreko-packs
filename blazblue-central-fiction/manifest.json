@@ -1,0 +1,52 @@
+{
+  "id": "blazblue-central-fiction",
+  "name": "BlazBlue: Central Fiction",
+  "gameVersion": "2.10.3",
+  "steamAppId": 586140,
+  "palette": {
+    "start": "#1b75d0",
+    "end": "#b91c3a"
+  },
+  "defaultPair": {
+    "left": "ragna",
+    "right": "jin"
+  },
+  "characters": [
+    {"name": "Amane Nishiki", "slug": "amane", "dlc": false, "sizeBytes": 460088, "sha256": "2a237689f7ce1375135aa5de670e35dad14ce1b2f5c5f7df43929fc0428ee1a2", "thumbSha256": "793833ace54a6530866a99c709085b22fdae8f8c8123666ee29941cbf1932970"},
+    {"name": "Arakune", "slug": "arakune", "dlc": false, "sizeBytes": 383590, "sha256": "965951dcd5b608f24da79eed2752cfe65d55e51099e48b990e26cbcb68bd52cd", "thumbSha256": "214c818209034d0ab476e3e3d71adad7f84b583af08beb397303adc9d9fe5ebc"},
+    {"name": "Azrael", "slug": "azrael", "dlc": false, "sizeBytes": 364054, "sha256": "18809fa99a0fb724f3b0037224d5023325aac0356765f8ef0b3737ff616c5391", "thumbSha256": "f5db3c117b624ebb4a161ca06a3745933a1020e24ebb1dd7e6633a27051b8951"},
+    {"name": "Bang Shishigami", "slug": "bang", "dlc": false, "sizeBytes": 386280, "sha256": "371a4583c0c7670b759b1b9e5fef844bffe8b676b1c39b5a8d27d5592ef0d838", "thumbSha256": "29fe30e319997ebe322e8b42ae296f92a3f01b09623a0542a943ee96d08d000e"},
+    {"name": "Bullet", "slug": "bullet", "dlc": false, "sizeBytes": 258118, "sha256": "2dda7d8deca8ed3c5c2a432c40129b214d7d9efe9868ebbfe3e3a84f83ed2e5e", "thumbSha256": "5349f4ebedce11f1a25e9dcf1df92036f3b4199d615e70f74b85b6b15b8e6783"},
+    {"name": "Carl Clover", "slug": "carl", "dlc": false, "sizeBytes": 359420, "sha256": "00275a5c98d7145b4ab8c644e06f61bd0255912fd3de665144968c991581d814", "thumbSha256": "3455a9eb4cd62ea88fd7ee6beac7383cceb1baeacc976955e451cad03183f297"},
+    {"name": "Celica A. Mercury", "slug": "celica", "dlc": false, "sizeBytes": 383984, "sha256": "42eca3eadadba5bcb347a010c75ef3aca6b8acf8917118d0dd01c3e411199313", "thumbSha256": "1b6b1b9357fb47e6dc77959e32e820fb942ada9bbda70a6ca4222be1ae135080"},
+    {"name": "Es", "slug": "es", "dlc": false, "sizeBytes": 526158, "sha256": "f27ba063815dc7aee96032d4693a3e29429549d53cca6ce07b7273007fc36978", "thumbSha256": "37270cbceba048f6b8fd4e61584646d16b43423c4c496a4ef0824107868f8a07"},
+    {"name": "Hakumen", "slug": "hakumen", "dlc": false, "sizeBytes": 353628, "sha256": "cca6c24d11941e6019cebaef5161db885115aa66de57225e1a7ec18b1ef48d73", "thumbSha256": "64c564dc1b31a9698a2c850ee77f053cc1a46a173c325c11299a49bfa5123ac8"},
+    {"name": "Hazama", "slug": "hazama", "dlc": false, "sizeBytes": 191354, "sha256": "3c42fc33dc3d83264cdafcfdc98f5335fba476e1da365af7efd6a637822ee24d", "thumbSha256": "a01de378131ba3c0a67bdce9a04d66c3e477362c3bff505e465ee9042b8cc9dd"},
+    {"name": "Hibiki Kohaku", "slug": "hibiki", "dlc": false, "sizeBytes": 359092, "sha256": "38df6adac18e75b059b3dbf5e3c1c8f44d2e6b8f792154f003ea98f5e5af112a", "thumbSha256": "1b5874a79ab8185d6aa5487244b353412ebcb9332c03af8d712ba66950b3e07c"},
+    {"name": "Iron Tager", "slug": "iron-tager", "dlc": false, "sizeBytes": 375954, "sha256": "8f3959996c26d20a5a71d7aaa809e6c28ed347c03d03e633268eb56b89f3f3b7", "thumbSha256": "656706320a99382c1959b5e1aeda5c5028cc8958f6d663244e7dd64649eeeb7c"},
+    {"name": "Izanami", "slug": "izanami", "dlc": false, "sizeBytes": 464414, "sha256": "98c3048d90c7a1908b3bdaac32ca054fb71b3ff3958abb9052b8983c0993aa10", "thumbSha256": "04fd338440459665664acddc50904a5d324467f1dc880f76b3f9303f4e07b8fe"},
+    {"name": "Izayoi", "slug": "izayoi", "dlc": false, "sizeBytes": 329036, "sha256": "f6f6d6096178f86643c848ac7f06b1a91405bcb83c564a9701d966157df4739c", "thumbSha256": "5218b381fd7c3a9d1aa1f21f31225f56c3c5886ed416ca73fffdc95cd3767e01"},
+    {"name": "Jin Kisaragi", "slug": "jin", "dlc": false, "sizeBytes": 303692, "sha256": "23c6cdc9eefd0bd9f69d884215780ac84e5115df16a38727212e4e5431f6737b", "thumbSha256": "6fca5100fb3fcec50e52b8d473d3c1f699f9e1754ba59d17a1b94e23e449cf64"},
+    {"name": "Jubei", "slug": "jubei", "dlc": true, "sizeBytes": 347814, "sha256": "daa88a09c6fa1e3e92b1c4d66dbc8d5aa247f5e27814d00e1e655111a32d4494", "thumbSha256": "23c2286f0f62fa28284a76137a8c8d35d23a1d67052cc62f500dffcbdff9008d"},
+    {"name": "Kagura Mutsuki", "slug": "kagura", "dlc": false, "sizeBytes": 295082, "sha256": "f4725598eefdf96753a1f0a7b8bc0841c920c9e88eb9cc5aed5524cb74f8ff8d", "thumbSha256": "b69a95674482880f8486381cf01b0330680f44b0b6aa5578049a2102c0a1e2b3"},
+    {"name": "Kokonoe", "slug": "kokonoe", "dlc": false, "sizeBytes": 446424, "sha256": "8e17aa32a73dd31d9321a6b2f44aa20aa4e5cdfb009b64efb4548fd226003ed2", "thumbSha256": "4d6030f4122d777cb850db10474dc3e5d0a4f928b5d6e94db2a6dfe8081839c5"},
+    {"name": "Lambda-11", "slug": "lambda-11", "dlc": false, "sizeBytes": 357264, "sha256": "eec3e0f333515de83d404dfe82b6ef8daab53e62ad86eb665540bc0ff8bcca7f", "thumbSha256": "17119d5f0c607a2a297d1c18d01d587000083b0ad076e547534c93040ac377f2"},
+    {"name": "Litchi Faye Ling", "slug": "litchi", "dlc": false, "sizeBytes": 315624, "sha256": "921d318f46e8c9c6dd6ee8727f40b20c186517013968bae904e372ea4092c027", "thumbSha256": "81e5128bab4b0c7a1e6bd2ecaf9049482abd5ce0bbfa5157772e18394d4ceca9"},
+    {"name": "Mai Natsume", "slug": "mai", "dlc": false, "sizeBytes": 325128, "sha256": "8a0db2d8bc0c80d14d3b4b6479979629d8826a245fa794263f2fbdad42c8fb45", "thumbSha256": "f59f068948953a0e1bc1ec08718f3e782631129d2efa68205f82f363db38b409"},
+    {"name": "Makoto Nanaya", "slug": "makoto", "dlc": false, "sizeBytes": 213970, "sha256": "0071f7b00ab32dddaa7ab0bbd0915f34f096fc7c4315ddcf56b87ef9a50fc8e4", "thumbSha256": "d7ccd1d02af5f095832f216ba7d1a978be2c861eee06cea4d69a602e49806240"},
+    {"name": "Mu-12", "slug": "mu-12", "dlc": false, "sizeBytes": 384716, "sha256": "2df08701961f030226e9410f6e6004416b0d0655726544056c696635538b3215", "thumbSha256": "14cd42bcff2b326166352aa19764de8546719e573382ab61015194f0334727ca"},
+    {"name": "Naoto Kurogane", "slug": "naoto", "dlc": false, "sizeBytes": 275554, "sha256": "9af6f43306f2502204f28ff0b0a0da10fc650df10630decad86d43ff16f0e2d7", "thumbSha256": "d37afa5ead6de9d5f60d63df9e17f2e4c9c79b58b64033672baf371287cdcb77"},
+    {"name": "Nine the Phantom", "slug": "nine", "dlc": false, "sizeBytes": 489088, "sha256": "964c6bd9abdfd432dacd9dc48bc3dbf5bc8de163380502010bc8f60862706af2", "thumbSha256": "07a8103680e2e88b1dd75b1d732819da73b5c5de343f925b6d84f5f6ca11f107"},
+    {"name": "Noel Vermillion", "slug": "noel", "dlc": false, "sizeBytes": 269094, "sha256": "ca983156c0302e531ca6a25d6d7a4b361290d36b1a5141101d32c40421a8473c", "thumbSha256": "9995077680a1657e925591e43150c9f3d119d9254d2639aa6e46ca9748d9b1e5"},
+    {"name": "Nu-13", "slug": "nu-13", "dlc": false, "sizeBytes": 394812, "sha256": "7363038eb5bb5c592f530c0baf74e66b77add9479550a6bfdb7e7b5e0b6c4e3f", "thumbSha256": "c600ed53f10bd63d4addae7fe9e7bc515e916b2786efb98c631350fb8c1ed9d6"},
+    {"name": "Platinum the Trinity", "slug": "platinum", "dlc": false, "sizeBytes": 389550, "sha256": "7b9956a01c029278c5b9f895a2db839077c660913aeac9b9bf85530d383894f8", "thumbSha256": "1f376114d3ad565510e34bed51d2c1b4aaa074363da82b39d9503d1674cefdc8"},
+    {"name": "Rachel Alucard", "slug": "rachel", "dlc": false, "sizeBytes": 353412, "sha256": "0208a0e9535c2566d55ba7964ba8ee14934014b5d6265e041f16e07588527311", "thumbSha256": "141a752da2682523523082038bf9c10404ff781e612a6ceb21e228b6ae10723c"},
+    {"name": "Ragna the Bloodedge", "slug": "ragna", "dlc": false, "sizeBytes": 278148, "sha256": "16f0d178715db430a7cbf215446089245f7b7bd62a72c9c18f16b6af9ab70483", "thumbSha256": "cb9ac4b45a4db79a154f3a72649d83826e01460cf2471138a38573c50550e3bb"},
+    {"name": "Relius Clover", "slug": "relius", "dlc": false, "sizeBytes": 407056, "sha256": "595a517f9b3dfb388d52cdf61350f46ce15b4ad4281306ded0c1f65a8a543e78", "thumbSha256": "412116074ab31d1ddb218ceedcce1cd42b3904b66f1a489eb70be666dcda2696"},
+    {"name": "Susanoo", "slug": "susanoo", "dlc": false, "sizeBytes": 345370, "sha256": "f630f6165cffef0c3e943a20682293635aad2ca3c4d221509db95c1ecbbef185", "thumbSha256": "e1420951762a6b3c0d0d1a4e46efacb949a8730ca3bc8107a6bb0f1deb7c2e6f"},
+    {"name": "Taokaka", "slug": "taokaka", "dlc": false, "sizeBytes": 364644, "sha256": "081215413d0032e766d7a249aa1ecf5b2cb0d03e98a29f499d5c62a984f3d398", "thumbSha256": "58db5a4a8d68d09a4d6da5d8c75df567f07e827738f882c23bc465516bef91b9"},
+    {"name": "Tsubaki Yayoi", "slug": "tsubaki", "dlc": false, "sizeBytes": 414088, "sha256": "a6e755e2ad7ab400db03e2a013de05d4aca985b7a6dc703a18f9c5058b49ddbe", "thumbSha256": "be3927400494702642fd9ed756a1f52cebaf8138056f23ab4be1100775d5761f"},
+    {"name": "Valkenhayn R. Hellsing", "slug": "valkenhayn", "dlc": false, "sizeBytes": 230358, "sha256": "5bbfc7379af6ca7663519a237628efe472f9106c8a549fa05650f64860553a6d", "thumbSha256": "a8e7c085c786a19021dc3be69fdfc5c97f8e887b6aa33e62a2e38ac6f2fa6712"},
+    {"name": "Yuki Terumi", "slug": "terumi", "dlc": false, "sizeBytes": 652434, "sha256": "493b4aba0a2d304b9d1d70500a9a96e517a6304045d44461590b736002aae45c", "thumbSha256": "779809ebc3e1073af446bc2706aeca422996e168b678554c4a06e80c168c5c1d"}
+  ]
+}

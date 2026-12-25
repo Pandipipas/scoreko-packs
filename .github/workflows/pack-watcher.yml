@@ -1,0 +1,67 @@
+name: Pack Watcher
+
+on:
+  schedule:
+    # Every Monday at 08:00 UTC
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+    inputs:
+      pack:
+        description: "Optional single pack ID to inspect (leave empty for all packs)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Preview findings without opening PRs or issues"
+        type: boolean
+        default: false
+      max_prs:
+        description: "Maximum PRs to open/update in a single run"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: pack-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install --upgrade pillow
+
+      - name: Configure git identity
+        run: |
+          git config user.name "scoreko-pack-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run pack watcher
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_PACK: ${{ inputs.pack }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_MAX_PRS: ${{ inputs.max_prs || '5' }}
+        run: |
+          args=(run --max-prs "$INPUT_MAX_PRS" --base-branch main)
+          if [ -n "$INPUT_PACK" ]; then
+            args+=(--pack "$INPUT_PACK")
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          python3 -m tools.pack_watcher "${args[@]}"

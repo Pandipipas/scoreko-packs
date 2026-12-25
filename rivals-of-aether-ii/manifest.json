@@ -1,0 +1,34 @@
+{
+  "id": "rivals-of-aether-ii",
+  "name": "Rivals of Aether II",
+  "gameVersion": "1.8.2",
+  "steamAppId": 2217000,
+  "palette": {
+    "start": "#f0a518",
+    "end": "#1b2a78"
+  },
+  "defaultPair": {
+    "left": "zetterburn",
+    "right": "orcane"
+  },
+  "characters": [
+    {"name": "Absa", "slug": "absa", "dlc": true, "sizeBytes": 1051286, "sha256": "d9b81fae2c80acc571f55e0d9015888d4b94c205f6110686a8c8b144514984b6", "thumbSha256": "17239cdfeeae906d2d03bd93076ea10260089e697664cf704d56ea4e18229302"},
+    {"name": "Burnette", "slug": "burnette", "dlc": true, "sizeBytes": 197382, "sha256": "9e116fa968207df2c4e915e9273a512f383d56e545cc2158aad9b66eaf3ec8c6", "thumbSha256": "c68df820b22846e621d10d0b6fc2d81f7ac1a5681be151136860c25d280231ac"},
+    {"name": "Clairen", "slug": "clairen", "dlc": false, "sizeBytes": 2820798, "sha256": "f311150ad028555f1576eab43063b7fd612cdeb1dba456b6430d84b41964fab7", "thumbSha256": "39f85420332a31f8e0cc9616e92e628037b56a41e217b2f3e1cd17d5d1128bd0"},
+    {"name": "Etalus", "slug": "etalus", "dlc": true, "sizeBytes": 988750, "sha256": "06acd4594572a88980758ce862acf2b110026515329e68c10c30cb53b45029f5", "thumbSha256": "5dc2f996dcc5b362036ac49aa1a3fc531db5b3db7a54610acdb87a95c6f7bfb9"},
+    {"name": "Fleet", "slug": "fleet", "dlc": false, "sizeBytes": 1817988, "sha256": "1e36c3daf330b1a0e4fd374b72d6fd7f612f75453f6934258b84432de5683077", "thumbSha256": "4f4ed85a83f94a7b1e2f63997f8ae39f55dc90f6449abc1bdeddb6d2289edd60"},
+    {"name": "Forsburn", "slug": "forsburn", "dlc": false, "sizeBytes": 1505996, "sha256": "aaf71e630fb0f6181d8f2ae20bd8a92292f947c81b4d31b2a7cf27ddfebc6e0d", "thumbSha256": "992ed982ecd028dc7aff75f7fe685d124b7ad0500f1d46550f93e67244d48552"},
+    {"name": "Galvan", "slug": "galvan", "dlc": true, "sizeBytes": 2991732, "sha256": "88b6b5917b5ee8e0029586029e1c931d63c9747d298a62bf48936f0bfcdaaa35", "thumbSha256": "95dcd0c6d658084096ef089a5e410a295b7008d1f514039de582cb2b92e82f2f"},
+    {"name": "Gouie", "slug": "gouie", "dlc": true, "sizeBytes": 87072, "sha256": "d60451085e21defb8c036be28e347abfef6927da91cd557c7b263cfa178e6fd5", "thumbSha256": "ed079627875acb9440f95b8e9c6fa78bb6f33a62aad1247b7c9cdc7ac4615f1b"},
+    {"name": "Kragg", "slug": "kragg", "dlc": false, "sizeBytes": 4448602, "sha256": "96a1dbbca31c1a8fb0c917e87b39ab1ecc87d7799aed331f277638591522c2fa", "thumbSha256": "8a6a6737a2bd351338d68fa69d97c9be725ac9a32d4adf25e502114d0a8ad572"},
+    {"name": "La Reina", "slug": "la-reina", "dlc": true, "sizeBytes": 327614, "sha256": "9e80675c54e29a8b25c124b9f48b871d1ad1193ab222731ce3872b1920d27581", "thumbSha256": "bd344c54d57821ec35b70a9ad6e92afadcff27fbf0e51d93fb6b0c560debe6ca"},
+    {"name": "Loxodont", "slug": "loxodont", "dlc": false, "sizeBytes": 2806302, "sha256": "a0bbfc2c2c31e47843417c717c1c53c1888c01dc8eaf6a37b21030f16e529976", "thumbSha256": "6a96fab136debb342ea9be2b788421e4a998d7b30378657525a163bf60ce0722"},
+    {"name": "Maypul", "slug": "maypul", "dlc": false, "sizeBytes": 568184, "sha256": "6ddda12676399b53b95c8da3a9dcec0f7f38f8be75375d958cc11c5f0b03dad9", "thumbSha256": "923d7026fdb6a879ef5e50edbcfdd9443f0b93596241014ede139a27e7093d58"},
+    {"name": "Olympia", "slug": "olympia", "dlc": true, "sizeBytes": 2014014, "sha256": "e55a3b3fed1a366c1f32edffc5f78cf3b422de48e7ffb13f4ac8b6167edefe6a", "thumbSha256": "3e1dd46709f6f5fb1ee02b8a811d41fdaeaa2010372b94ca90bfc60f9d93fba4"},
+    {"name": "Orcane", "slug": "orcane", "dlc": false, "sizeBytes": 3542210, "sha256": "978298169bc8da66d52a7ac5f6252a0229d9b73ae4c30a3cf55dbeac195ea748", "thumbSha256": "e2315478da8b025b26d3e83a0ccfe719d01f92f6ac2eccfef47a49bd05a27a1f"},
+    {"name": "Ranno", "slug": "ranno", "dlc": false, "sizeBytes": 1272466, "sha256": "3f7522f7779b99b9f867905e9ef24d8d26710d6290f84713a613d11a7e539bc0", "thumbSha256": "281c5fc4d617efdc618d496933614581c19bb10e53ec585608868e609bc1b4bc"},
+    {"name": "Slade", "slug": "slade", "dlc": true, "sizeBytes": 2701106, "sha256": "1cea45e8f392d0e89f7465e2b166f5a4efdda803d842527cdde0161a606b952e", "thumbSha256": "4f4676c0c8d9c6e15462da9eefa6b950c1c916b008fa90dbe330c812fae48164"},
+    {"name": "Wrastor", "slug": "wrastor", "dlc": false, "sizeBytes": 3358434, "sha256": "9b59f0289ad2e553b9dce6ae8ee0deb74d6f03f23c68ab85c92e7a0024347722", "thumbSha256": "d8456c55420d37f9fb7bfcb394b4dea1fed99ca6ec2005f93cd3c6c5d4278d76"},
+    {"name": "Zetterburn", "slug": "zetterburn", "dlc": false, "sizeBytes": 5836056, "sha256": "16dba29b5c2f6bcd0d795f09cddb8ade35e7b3155425879558647e8e1da84211", "thumbSha256": "d2595cec8287b2ecef750268dc01ca6a44ab39d9ebeabf7dadaf02bc66ff3edd"}
+  ]
+}

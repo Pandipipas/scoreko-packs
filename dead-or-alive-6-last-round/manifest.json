@@ -1,0 +1,48 @@
+{
+  "id": "dead-or-alive-6-last-round",
+  "name": "DEAD OR ALIVE 6 Last Round",
+  "gameVersion": "1.20",
+  "steamAppId": 4144680,
+  "palette": {
+    "start": "#d61f2c",
+    "end": "#12264f"
+  },
+  "defaultPair": {
+    "left": "kasumi",
+    "right": "ayane"
+  },
+  "characters": [
+    {"name": "Ayane", "slug": "ayane", "dlc": false, "sizeBytes": 148398, "sha256": "3701ee8b356d9cf3d8aa1c3487a3d94836f41d5999cb8d5bfb887573ec892bf3", "thumbSha256": "8b7970bbbbcfd941f2eeb42aa3e462d2dca375211046fe10daf43e6350a3adb2"},
+    {"name": "Bass", "slug": "bass", "dlc": false, "sizeBytes": 201360, "sha256": "5f3168023d5091ed0a81a0f654e49cda6b3fbeb59cefa3a8ae1add0b23336541", "thumbSha256": "d21316d475a789c1bfc67a8082a625239f88212a73dfaf88466cc3f909abec0f"},
+    {"name": "Bayman", "slug": "bayman", "dlc": false, "sizeBytes": 228326, "sha256": "e91fca190d2dff5a8c0bb3a2dc7fbc949e0232e55ecb2130de52613b6264c685", "thumbSha256": "4f244f24e491f0fa4531aeeb59ac0868c8d49f36fc1952f252da91d31fe3e4bf"},
+    {"name": "Brad Wong", "slug": "brad-wong", "dlc": false, "sizeBytes": 134456, "sha256": "b5259cd0587862ce1a706f072d614a6935be6bfd42f4974669d50ee040c5f133", "thumbSha256": "2db250bf9841faafd4fcf7c5d9212c806bf6a873f968f5f8398735664f53cc75"},
+    {"name": "Christie", "slug": "christie", "dlc": false, "sizeBytes": 146976, "sha256": "8fbfad01030839f9f0cdb613a296c02498386bc5109cfd68ebde0afd30de6d53", "thumbSha256": "9d67b84cdcef3e307efc84eeec88269999fa07f5df7b54eefaecab86dc6cc6ee"},
+    {"name": "Diego", "slug": "diego", "dlc": false, "sizeBytes": 185612, "sha256": "740c8c2c01c051f95610874660d65b8cffc447ec04768f93b901928bbc3c8846", "thumbSha256": "ce9434866157e47994dd3744a9a122c14fa95f47c2db48f03e305a333ee9fce4"},
+    {"name": "Eliot", "slug": "eliot", "dlc": false, "sizeBytes": 246638, "sha256": "3abbf0aa371cd86c1dede23414ce053af410ec628ee884a9e828b9c9ecea2437", "thumbSha256": "a975a8c1d6789cc873a5de09e545a3488b7432f60af97a98c66c9b653349b468"},
+    {"name": "Hayate", "slug": "hayate", "dlc": false, "sizeBytes": 266628, "sha256": "cafd09490836e5463210f63544bd849f7ff6a00ca07bb131661e54458f17f5a2", "thumbSha256": "a23215f94c27d6058b03ac6e088bf180e7418d7b154a2c06c1dc627314d569b7"},
+    {"name": "Helena", "slug": "helena", "dlc": false, "sizeBytes": 160088, "sha256": "c0472d33f174181f6054a354011b44edf4657534048f838ddcc46ba5891205c7", "thumbSha256": "782f0fde8afc9d3dc1b2808deeb0b37e0dcf337146bcaf3ceae99f8823f234ef"},
+    {"name": "Hitomi", "slug": "hitomi", "dlc": false, "sizeBytes": 143020, "sha256": "c913aa2f8e367029dfc0450aa92eb28a54127bf470f2a6432e6790adeb7eaa0f", "thumbSha256": "649229554271ac4efee82778d2c5b7f1cddf70d71d15634c7ce53160fd4d6c79"},
+    {"name": "Honoka", "slug": "honoka", "dlc": false, "sizeBytes": 155224, "sha256": "51bf3837545beaaf70244931b7dfed7309ae57b49ce25d179efdcc7d8111586f", "thumbSha256": "ecde7037c1250253035090919541060b647ae93a4e720f5f689b1682ac9c5147"},
+    {"name": "Jann Lee", "slug": "jann-lee", "dlc": false, "sizeBytes": 172542, "sha256": "0bd02aacbcc50e81a221cf6a8ea13e53e8c5b15f84cf1b817c52076f1acb86ac", "thumbSha256": "00f7ab2656c01c5871b4c912f3de91e91696190621838a159381863a778094ad"},
+    {"name": "Kasumi", "slug": "kasumi", "dlc": false, "sizeBytes": 189446, "sha256": "ceba8cc04eda952bccbc5ebc7aedae5f613c95846fc934a526f64c58e7895269", "thumbSha256": "784379c3f0f76bc7477e035f2db34740ead7f5b1a7dc51a3463ca33d834642e2"},
+    {"name": "Kokoro", "slug": "kokoro", "dlc": false, "sizeBytes": 134980, "sha256": "7be968a68a58304ccbce1d5d6aa8b173c45796ce96125602b17d515429b4340c", "thumbSha256": "f2f815f15c8d7fa6312dfe4ade2c0fe8d0b6e778b89100203c6d90862f7d4fca"},
+    {"name": "Kula Diamond", "slug": "kula-diamond", "dlc": true, "sizeBytes": 278050, "sha256": "a13bb8fe762eb8ccfec1630000b01ba2c4b16c7de4f7fa28f18102a5b059b73f", "thumbSha256": "74190ec510b2e9ae3b46be7eedc1420a48596bc23c42cb5927244ab1a37b2b76"},
+    {"name": "La Mariposa", "slug": "la-mariposa", "dlc": false, "sizeBytes": 284160, "sha256": "bce3f80aae98b9f051f1110f070d399839b377b6f8d1f5e8a4a7144512d56f12", "thumbSha256": "887e009497126a4f8302ed351110558791a3f2f6b8cbbdc076950a705e2699ac"},
+    {"name": "Leifang", "slug": "leifang", "dlc": false, "sizeBytes": 151966, "sha256": "038377c16ce78f659198f29e9742391aa25abbe8ba47cde419274d19b8f337f0", "thumbSha256": "4b6c71e88b3615258e9cb2a3c3ce4638dab6bc130820fc02ea7805a43267b72d"},
+    {"name": "Mai Shiranui", "slug": "mai-shiranui", "dlc": true, "sizeBytes": 207124, "sha256": "dba978de54df79ecad007f4833c879f38cdd374dc86c0b6267dadc950e697d1c", "thumbSha256": "4ae085f2cff2894b18091d9bc8ad51b4f40cb306ae16241fcfc6a887f03c6bdc"},
+    {"name": "Marie Rose", "slug": "marie-rose", "dlc": false, "sizeBytes": 197508, "sha256": "db88e1fdd2b5b6b97a3de960fe45d0fa73f35bfcaaa0dc2e67cd187d523216dd", "thumbSha256": "8f9b86422558b2d584488f7698683ad1cfb7d76e58983dbfb2ef0e7874787cf3"},
+    {"name": "Mila", "slug": "mila", "dlc": false, "sizeBytes": 143118, "sha256": "335e99cd425bffce5bb780c999e49821ba51c0005c45360efe97f128948d88a7", "thumbSha256": "3bfdd202f1d8edeccc50ed3908f790aecbf5ce8d0459c4edfbb94bef8b5ecb10"},
+    {"name": "Minato", "slug": "minato", "dlc": true, "sizeBytes": 165770, "sha256": "81aa4c9f2a6a3f90428614cb531e79e93a362a70743bb01b9c274194ce033b9c", "thumbSha256": "ef248cf6f965f93e44aa3cae5e2cbe039f630e4ec4f9b72369574c5e5e634be4"},
+    {"name": "Momiji", "slug": "momiji", "dlc": false, "sizeBytes": 180938, "sha256": "038ada65fd6ac741e24ce6a1563668376674fe173a1a2e0b6afa552858c7c7b5", "thumbSha256": "4bb6ffd647f83ecc5992ea243af5df2560d0c988be7a3bc6c33b33130153c8ff"},
+    {"name": "NiCO", "slug": "nico", "dlc": false, "sizeBytes": 161100, "sha256": "b0dac13fbe424f1a670698c6b2ec2edb0eca704f49bfc5d99867ce155564e41d", "thumbSha256": "9a75cdfb1bff250f9044f5648837a7a4de49b9aceb06d43f6e0d6b528fb66071"},
+    {"name": "Nyotengu", "slug": "nyotengu", "dlc": false, "sizeBytes": 291650, "sha256": "01de70f12e6dc08e29b577cbe9d3d900ce181e7178e1a63bd265de4bf5eab5e5", "thumbSha256": "6e5c2cda4273529a7b77dfb83807d70f000f27b5435d5f5ccf9f20a9ed6b212d"},
+    {"name": "Phase 4", "slug": "phase-4", "dlc": false, "sizeBytes": 826056, "sha256": "7bb36b1a4fa6ba75798c44487e31e20ca51168d687ddce97b7f8e46634e65c59", "thumbSha256": "e7e67c8d4e5633d0585fcef88bf32f874ecf21ea66364a617729ac14b5d6f4d8"},
+    {"name": "Rachel", "slug": "rachel", "dlc": false, "sizeBytes": 156760, "sha256": "20364bb51f7802836f048c5af5c53eb49023cfce31846aa197f21ef0b1dbf02e", "thumbSha256": "e6f1169ff01912b52a92eafdb55368d6511864f0390af08780a4556eb05a6135"},
+    {"name": "Raidou", "slug": "raidou", "dlc": false, "sizeBytes": 549092, "sha256": "a8981b339ac32eb3ce3c4d702a04f8e82e536d2bbb4ea1d7baae6f9c8e6a1f9a", "thumbSha256": "2b7ee25e9b0386a2b6183a1c0d82bbbf6ed23e97f7a50dc81ce254971e5aacc7"},
+    {"name": "Rig", "slug": "rig", "dlc": false, "sizeBytes": 145328, "sha256": "49c2a9d65ad4308ffaa0288f236cae6013957d7db6895120ca8d7e13e1656978", "thumbSha256": "56c947fac521edba35211f737954b2fbea9d000c7942e04d776daa2973962cc9"},
+    {"name": "Ryu Hayabusa", "slug": "ryu-hayabusa", "dlc": false, "sizeBytes": 134380, "sha256": "83fe19267cbcf262387da1e4e4f72cfa5359e33b7ab976b06c2a08d0034ff4e1", "thumbSha256": "c4e4a44108fcf61b8c5f81d26a125be65764bb3ef9d91b680587e99fe53137e6"},
+    {"name": "Tamaki", "slug": "tamaki", "dlc": false, "sizeBytes": 309062, "sha256": "c3e49f780809c79ddc82c1d751b8df0025926a26cd65dcc1647019b1d78d87a3", "thumbSha256": "d6e0e077028a56b03ea84ba777b716c5e6dea824b914ca239b6acd9597b404ac"},
+    {"name": "Tina", "slug": "tina", "dlc": false, "sizeBytes": 284818, "sha256": "ab7b8e9a06f4ea5337fbc388a86cdbfe2bfff967d85a53e3f1c1f7a3d4f83738", "thumbSha256": "067f051b4762c45498ac6d14c820e0c47a3f776943f4d9bf79b65edd0360c0e1"},
+    {"name": "Zack", "slug": "zack", "dlc": false, "sizeBytes": 173468, "sha256": "aec9c6a8a08f031379ec6cdea5e19f0df7c2b1838d1782e9f7793d6d00b898b8", "thumbSha256": "d142c2849020382208f3837c9129a545695453bb7eef5c51b13b2cca515d8609"}
+  ]
+}

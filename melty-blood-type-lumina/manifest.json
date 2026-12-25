@@ -1,0 +1,38 @@
+{
+  "id": "melty-blood-type-lumina",
+  "name": "Melty Blood: Type Lumina",
+  "gameVersion": "1.50",
+  "steamAppId": 1372280,
+  "palette": {
+    "start": "#c41e3a",
+    "end": "#1e2a5e"
+  },
+  "defaultPair": {
+    "left": "shiki-tohno",
+    "right": "arcueid-brunestud"
+  },
+  "characters": [
+    {"name": "Akiha Tohno", "slug": "akiha-tohno", "dlc": false, "sizeBytes": 122836, "sha256": "e7a09e78c330adeb94c30b5a6a6adf05c5ef89cb2593b9d874a4fb4d8791e116", "thumbSha256": "caa30493cef0c9e1f576cd9c3e18b10e266ed37467b0b9e1dd941c2d16ac1281"},
+    {"name": "Aoko Aozaki", "slug": "aoko-aozaki", "dlc": true, "sizeBytes": 85188, "sha256": "f501d48043110d86899e731e62ec5051c78cd68ed2bdae0657d7d0c6ab660fb8", "thumbSha256": "ed0e1d835fbf198f81240de7766595f555beb757ecde74e66bb5ccf1737465c7"},
+    {"name": "Arcueid Brunestud", "slug": "arcueid-brunestud", "dlc": false, "sizeBytes": 98796, "sha256": "0a1742b1c66d41cc8532dce09ffb054316c7ada7f812609bac694ce470dfcdf5", "thumbSha256": "8ce962a30a74bee7a37c9280255fafd96cdc80b4a6a085455bcd1c182b933b67"},
+    {"name": "Ciel", "slug": "ciel", "dlc": false, "sizeBytes": 136706, "sha256": "7d0cc24c8cb7f2ef9ed3c57d93766271aefc26bde069372da4f9e61bd618a571", "thumbSha256": "9d7fe691c90a6762f1fbddf1e95b1649d795caf18b322084782449f2f4399ffb"},
+    {"name": "Dead Apostle Noel", "slug": "dead-apostle-noel", "dlc": true, "sizeBytes": 112652, "sha256": "802743f9b25ed8f2a96c94ce997017c3c377f2a1f2a913ba2ac309b23a9ea9b0", "thumbSha256": "681cd9e8c3232f0227d5d2d58603d2a34b36a6879e3f3a2950b86e54e9303bb8"},
+    {"name": "Hisui", "slug": "hisui", "dlc": false, "sizeBytes": 124602, "sha256": "d7aea4f76af02db3b7e0a1dec21d94eaa8510eb55a1cc29676d953808e818f57", "thumbSha256": "648647c7cba882fe9b62902cbe4ea615ea176b54b8100e16585e6d1445367537"},
+    {"name": "Hisui & Kohaku", "slug": "hisui-kohaku", "dlc": false, "sizeBytes": 220044, "sha256": "939c2c07d5640ec5adb5f3b27451ca49d03982e032f6424648837da6c80a72f0", "thumbSha256": "3022a0887e88b0fdce7c803a5719543bd3f705207643332ec1a1b3e0a6c22038"},
+    {"name": "Kohaku", "slug": "kohaku", "dlc": false, "sizeBytes": 164046, "sha256": "0fde8bb406b0d5b247cf6d57fc21a17c1dd72386b6e184cf381571a0c7dc9425", "thumbSha256": "cd77436d9242214d23c0fe3b8707c53d3efeb1018bed9ada148f82d6950513d1"},
+    {"name": "Kouma Kishima", "slug": "kouma-kishima", "dlc": false, "sizeBytes": 164474, "sha256": "b6b063660c1289326d65e7ad6c01b0dda924f6e39d4a0275c784b5407a0cbb66", "thumbSha256": "e7488153bbbd38138490fb2b0d40c4c3ba686d61a166049617a34f3c9eaf75e8"},
+    {"name": "Mario Gallo Bestino", "slug": "mario-gallo-bestino", "dlc": true, "sizeBytes": 77454, "sha256": "4deb503ae3d118fc51c10d5ff48d5d4ff5ac581c2364360d33809151a34e72ac", "thumbSha256": "224bc592df8118a783789ca4a47fe9b4a7e11a61624ea7a236c96e06b90d0e59"},
+    {"name": "Mash Kyrielight", "slug": "mash-kyrielight", "dlc": true, "sizeBytes": 83900, "sha256": "df27fea97d37909ee0111f337e0ea9fa595adb87e24caebed558a1d6819e129d", "thumbSha256": "156a83337452166e1ea9c33ea1947432e3f05cc7302ee92893984ef6669f21a2"},
+    {"name": "Miyako Arima", "slug": "miyako-arima", "dlc": false, "sizeBytes": 112220, "sha256": "5136b3cd27a6758e458cab77454ca951c9436e47cebb06349a50279ba1b6b65a", "thumbSha256": "0e3a6f3a64f225a780742c94259d9b8cf41d3e3177b7e602b137905931ee454a"},
+    {"name": "Neco-Arc", "slug": "neco-arc", "dlc": true, "sizeBytes": 87094, "sha256": "9435ea88e679bbe221a1fffc71cb74940cd01d734032f923d6327b9a48abbf7c", "thumbSha256": "5008091b7501fe048a1311ec1dd9604b71ed9cb113ab18351ddde7a460b7228e"},
+    {"name": "Noel", "slug": "noel", "dlc": false, "sizeBytes": 146262, "sha256": "1db8e9d86e674318e7ad6612bb2def2a1426b7b7571aa9c5525548052248d009", "thumbSha256": "c1a1f342e32733979ea7258dc82591891d7f67f085c58c741ea09e19f59972e0"},
+    {"name": "Powered Ciel", "slug": "powered-ciel", "dlc": true, "sizeBytes": 75722, "sha256": "c2931dfb365fad841be2c2657e21add953c23d8c180be575c066daa4d81c4dba", "thumbSha256": "76837a865a0d387eb1e0111455db1bbe37922e3644dad924d91d55c97a5366a2"},
+    {"name": "Red Arcueid", "slug": "red-arcueid", "dlc": false, "sizeBytes": 123312, "sha256": "2cfc9f33489cf4ae8be8119d60a41a74a30303242cf11fab8443bfadb79e8884", "thumbSha256": "26069cda8311cdc9a789f84566c59d381b4af848031a36051a82ed398bfe340d"},
+    {"name": "Roa", "slug": "roa", "dlc": false, "sizeBytes": 102150, "sha256": "9d5fc0be48cdc80660d5bf8ad40f2d877208bf84bb07304704867a4c77f5527a", "thumbSha256": "def8417e402b1789933ebb51cc7efe3b091264ceb2d6ddee76d81fcb6e77ca92"},
+    {"name": "Saber", "slug": "saber", "dlc": false, "sizeBytes": 218930, "sha256": "ef13760ee2e5d1fbbba29000cd4f6ffe8a52bafcb66a60319de836a68e06d817", "thumbSha256": "74c7126c0ed34a8335a80ca9c4fa41569d2c9c6c3e503c4b4ca4df1dfdeb907e"},
+    {"name": "Shiki Tohno", "slug": "shiki-tohno", "dlc": false, "sizeBytes": 80430, "sha256": "1bd4c9e56d4423944fee512919561097f1d60641ae1b543a510f2cf01b2630eb", "thumbSha256": "0aa6a088f692c0180d67081fbb06650c3e6b32b98a7ae5a56cf530477767e572"},
+    {"name": "The Count of Monte Cristo", "slug": "the-count-of-monte-cristo", "dlc": true, "sizeBytes": 131310, "sha256": "b4c12940ec5dac2b25c90a2d17fc701ee2bf6740d4b286cee1ca7943398b01e2", "thumbSha256": "0a89fabbc6c26d5aaf376f556357074b183859edb6a97650242a70c69a2260ba"},
+    {"name": "Ushiwakamaru", "slug": "ushiwakamaru", "dlc": true, "sizeBytes": 151010, "sha256": "75956ffb9aab17c7d25268fb9e334a144644f6d4ada755451ff7875832ff42f9", "thumbSha256": "bb8cfe6b17cb931c555af3e01b2129afc5744cf3d9d30d10ff583eab581bb486"},
+    {"name": "Vlov Arkhangel", "slug": "vlov-arkhangel", "dlc": false, "sizeBytes": 167170, "sha256": "fe4c2e9655be92187a4d384b3fd2e4045db23b1a9a445868c06dafa9b75c9822", "thumbSha256": "bb7cfe27cc904b65aadd137b6e0e926122c61d65254015f4a65794043465576e"}
+  ]
+}

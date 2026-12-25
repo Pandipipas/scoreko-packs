@@ -1,0 +1,37 @@
+{
+  "id": "marvel-tokon-fighting-souls",
+  "name": "MARVEL Tōkon: Fighting Souls",
+  "gameVersion": "1.005.000",
+  "steamAppId": 3787240,
+  "palette": {
+    "start": "#ed1e25",
+    "end": "#18aaf7"
+  },
+  "defaultPair": {
+    "left": "spider-man",
+    "right": "ironman"
+  },
+  "characters": [
+    {"name": "Black Panther", "slug": "black-panther", "dlc": false, "sizeBytes": 362588, "sha256": "28a075981c15eca9d3b0c368da9990c0836b0f24ae3c015f17c34d978120dcf5", "thumbSha256": "510e2fe2d531b62d5c8d631fd5e6a7cfd43938212d1dd2d943a88f7d573dfd51"},
+    {"name": "Blade", "slug": "blade", "dlc": false, "sizeBytes": 419990, "sha256": "5dd26b7343d6f50ebc935c0828bac319364c37644b71adb09c22b091f1406f1e", "thumbSha256": "13e98e5fbe35a486198d2d31772032de4a79623cb4022f29ad57a2c37ff2a0c6"},
+    {"name": "Captain America", "slug": "captain-america", "dlc": false, "sizeBytes": 404572, "sha256": "9d107358d639b41825f1bc04f616260405deb5f2106cc86397048c8e9edc8e8e", "thumbSha256": "8f5c1261ddb7b92454ee9df412d433348af3669f0e933ba718beb791feccc815"},
+    {"name": "Carnage", "slug": "carnage", "dlc": false, "sizeBytes": 518054, "sha256": "034352c5b3799413126ea667400d5020c2576b004da157403989262baff82f42", "thumbSha256": "103f5e1d3e48284894b80b6c581279d268a3214aae2dfc522f17f07e4eb97d2f"},
+    {"name": "Danger", "slug": "danger", "dlc": false, "sizeBytes": 468392, "sha256": "42756c8a1f8f9be8da512cddba9b4f7ce300f2ad6ccc2b066974445c18d5549c", "thumbSha256": "e9613f9d6ce6d56dce20a24e42a93eb0b2e8a7942431f127468dc63fda72cafb"},
+    {"name": "Deadpool", "slug": "deadpool", "dlc": false, "sizeBytes": 415124, "sha256": "dfa740746d787fb80837f1ce7ffe219543cc7f70e95a700cec6cbf707ded51ef", "thumbSha256": "4c3286666e210e479c61c3bcf220cb2c99c48a4a6b916c353ab8b7123f280681"},
+    {"name": "Doctor Doom", "slug": "doctor-doom", "dlc": false, "sizeBytes": 516508, "sha256": "6d0dcac5136722de71f5674dbe54a74d3253a0c72ca9187f5c84bfad47e50b3b", "thumbSha256": "3f87d1fe6e69df8d74db97c1809e4e1787217cb22f9d785541599eee8742e4c2"},
+    {"name": "Ghost Rider", "slug": "ghost-rider", "dlc": false, "sizeBytes": 624704, "sha256": "1dbf048faf72952abb1a165ed9b125d66356cb6f5fa4e8024da4e2486954907a", "thumbSha256": "00f157ae2f471d2472ac884aaba5d13c60737db8de2a75a0306d8daa286e38bc"},
+    {"name": "Green Goblin", "slug": "green-goblin", "dlc": false, "sizeBytes": 417434, "sha256": "111a725a486a324a21cff1e9c53c4dbaf1e207fba6daf811c00be82a836d92ca", "thumbSha256": "a795b239116a3f11ced56a30cbb909d5f2e033336893d4d15b2517482d0e0bca"},
+    {"name": "Hulk", "slug": "hulk", "dlc": false, "sizeBytes": 481966, "sha256": "e305ec2504e0bff64f7159dd56899c984afc77ec8c52653068ab65dfd603098f", "thumbSha256": "bbe4eb5bee7312b65b22d8338a6666e1c6c03802b5134a7127dd1b34a7412ff8"},
+    {"name": "Iron Man", "slug": "ironman", "dlc": false, "sizeBytes": 468026, "sha256": "1c7e93826fb472fbb8139766a32661c6b394ccc13750f9829d5a54241a6008f6", "thumbSha256": "0bf98cb2fd11c2a14f12f2d3d35d375ed3d688214a459c28465bd862d1c9dacf"},
+    {"name": "Loki", "slug": "loki", "dlc": false, "sizeBytes": 550048, "sha256": "71fb0a04820490fda00474d025c28adccd11ba94854fae28fcf79833da529348", "thumbSha256": "110b8698337d3861aa275cedcce699380ecfbc68279d14b1bfcad3ef8a49f8ad"},
+    {"name": "Magik", "slug": "magik", "dlc": false, "sizeBytes": 581158, "sha256": "97d893e9d46f2c09702f967ebbe0aaf689305b3226fb1f4949cc253b2c8198d8", "thumbSha256": "b5e110fc1a7427ec08bc8cb24d7fcfea6df7e89bded4ed82b66f2cd56e24c7f8"},
+    {"name": "Magneto", "slug": "magneto", "dlc": false, "sizeBytes": 671158, "sha256": "62791898e6a4f64f76a1c714565803f8d27a2cfda5166915cad550205d5015ff", "thumbSha256": "c54d15cf9bb52860cea0d8139fe7024299a42024d8cf1c3a1a7a76fce1ad5fc5"},
+    {"name": "Ms. Marvel", "slug": "ms-marvel", "dlc": false, "sizeBytes": 462060, "sha256": "851893180448a23335bb19be0da97a1b46d38258c7e90635bd04a48e751c88fc", "thumbSha256": "ff3f0e73811015f156c77d6924b565b53cab90fd8b77e2d2859df5a356bc114b"},
+    {"name": "Peni Parker", "slug": "peni-parker", "dlc": false, "sizeBytes": 747040, "sha256": "c6d2a99979f59f3462545bc09e9f92209aef5a5aaa34d6314b8e485c77fe37a0", "thumbSha256": "395764ed2615c5ffbf4659e248fa41e7eb08f709e6c2317e423d7a68a189233d"},
+    {"name": "Phoenix Cyclops", "slug": "phoenix-cyclops", "dlc": true, "sizeBytes": 575890, "sha256": "e3dcc2957e34213f9b499b9bd3c86a7f6a39017e0fe3104004005fd1a6813726", "thumbSha256": "628578f97fc63091b2547e9e794c8542e5de9291c8551496569da4635f5c80e3"},
+    {"name": "Spider-Man", "slug": "spider-man", "dlc": false, "sizeBytes": 341724, "sha256": "90139a5513758a67bf8745384c17c964b0694199e5ae139a5cf844326a16c02d", "thumbSha256": "595f1bab5c4f13eac755117296668039f20c9b50f089a6f6bb24c087e407840c"},
+    {"name": "Star-Lord", "slug": "star-lord", "dlc": false, "sizeBytes": 393706, "sha256": "799a5381a92f4e7e224c65f368c113bc6314be4d6ec9ebf108cf6f1cde137d22", "thumbSha256": "4adf6534d4ed3c80f814c1c575081871f407921dc3a4cedbc622edc7c7fffe2e"},
+    {"name": "Storm", "slug": "storm", "dlc": false, "sizeBytes": 477608, "sha256": "d96f56f229acd3d85ee85c3a6d28c3347024b97161e49cd9e32180fd92693d01", "thumbSha256": "6d31e39656f89587092280f6a1512cd983c69813a83d11abd593080a14c768d1"},
+    {"name": "Wolverine", "slug": "wolverine", "dlc": false, "sizeBytes": 391388, "sha256": "a5b44749e904e4d32f8058b3aab650df27c708517a9f150cbfb7ba3dd7987c88", "thumbSha256": "205d23a0b32585ae3bee567727d0fa6c102f6b78c5ad25d599580e90a5b05f0f"}
+  ]
+}

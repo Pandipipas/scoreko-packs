@@ -1,0 +1,28 @@
+{
+  "id": "avatar-legends-the-fighting-game",
+  "name": "Avatar Legends: The Fighting Game",
+  "gameVersion": "4.5",
+  "steamAppId": 2424420,
+  "palette": {
+    "start": "#e86a17",
+    "end": "#1b75bc"
+  },
+  "defaultPair": {
+    "left": "aang",
+    "right": "korra"
+  },
+  "characters": [
+    {"name": "Aang", "slug": "aang", "dlc": false, "sizeBytes": 58060, "sha256": "136e5c1ceceb45a528ba25dedabf456a7a84580966fee96b793967e351942fa8", "thumbSha256": "aa4ecabe8caecd38229bf72b765919e48f6bfbb7c9f45c6696d638c2697a53a7"},
+    {"name": "Avatar State Aang", "slug": "avatar-state-aang", "dlc": false, "sizeBytes": 59706, "sha256": "e5fb9b0cd08020b611b72b7b4d44933150d67569990828c3e6a1689b8b96e76c", "thumbSha256": "1be65db450e759c4e8e66c38e780f8b3d2daf46591b56f30c15131161dd396f5"},
+    {"name": "Azula", "slug": "azula", "dlc": false, "sizeBytes": 46758, "sha256": "967ce3a1eda4184f3ec9b89267c0da3c2219cac2cfab5814783b972252da597c", "thumbSha256": "9a3946d528c610b7e61618dd069521198a4dddb5565bfbdec07a36d4a9e5e22e"},
+    {"name": "Fire Lord Ozai", "slug": "fire-lord-ozai", "dlc": false, "sizeBytes": 68912, "sha256": "d3f1cf4e67f8d4ed1fe1d5858de1a6dafd721c695e6598913ab37da25e42863c", "thumbSha256": "9ef1f5a8076e265cfb0b9c10a6affec283b229c5e4c9e5c4efc012740b251aaa"},
+    {"name": "Katara", "slug": "katara", "dlc": false, "sizeBytes": 53808, "sha256": "afe3adf28abbe8af22e86bac86313f21ce37d8ee1f4a46adc22043f26513cd78", "thumbSha256": "308aec2b65c432a5c417a0a2e54d235384396829bc55c9b3ee094b6c5d550d66"},
+    {"name": "Korra", "slug": "korra", "dlc": false, "sizeBytes": 45092, "sha256": "9be2e1ab3c046b64baa7211fbd6a067e7d2491772439a76a47239ca3ddab2f42", "thumbSha256": "56c2535d963a10ee76c1ca823013d0626fe744596877a0e3b096135bfa1c5977"},
+    {"name": "Kyoshi", "slug": "kyoshi", "dlc": false, "sizeBytes": 68798, "sha256": "298c3a17bd996aa20f005ad66d99558e4561ecc3e2bad5385ca21df0c70b5abe", "thumbSha256": "45b654fbacb18391888f4037dd482bed20a72bea519d55f490dd4d122d2ad053"},
+    {"name": "Nightmare Korra", "slug": "nightmare-korra", "dlc": false, "sizeBytes": 38116, "sha256": "73cce73e8dc0f64d184b0cf7d68feca120df718b09967c9b8af7119b88b38624", "thumbSha256": "c66d41c6d22fc24f0c6aa4d7846cf79096cd56150b8acdf1cd91b5d37c1a4410"},
+    {"name": "Sokka", "slug": "sokka", "dlc": false, "sizeBytes": 62302, "sha256": "8eb1b99feb13b70ad81afb4dc6ee8daa0c1b2c2f5b39dfcfcd6e260dc2b4c9ca", "thumbSha256": "77182b8c6c2dce9a893f7625936115fa1423de0e04c4b13842be50c801fba7c8"},
+    {"name": "Toph Beifong", "slug": "toph-beifong", "dlc": false, "sizeBytes": 72324, "sha256": "dc1e34c459c96b14ce57822ae46ef7661085dd7fd196687985b54bd73e872502", "thumbSha256": "688e8400c787a31413cb8787176b9306bbd89e98275f5b37dbf30e7429b9e1f7"},
+    {"name": "Zaheer", "slug": "zaheer", "dlc": false, "sizeBytes": 48040, "sha256": "fb350105d3be76d5714a7093328fc9ea794db451919a26245db561b0f0f3090d", "thumbSha256": "8b1d713f19cea6c5cb3cd87fd453dac2124a1541b74b9dbcbe0afbcd07422287"},
+    {"name": "Zuko", "slug": "zuko", "dlc": false, "sizeBytes": 41858, "sha256": "078218bbb6536580255cbbacbcb307bf71cddca45936debd4627dd5f95e88904", "thumbSha256": "22bc590f7b106ea6c28c08ca19ad73497fe92d81c50702e45b13996f34f021ac"}
+  ]
+}

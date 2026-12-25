@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "packs": [
+    {
+      "id": "2xko",
+      "name": "2XKO",
+      "gameVersion": "1.3.3b",
+      "totalSizeBytes": 8901294,
+      "logoPath": "2xko/logo.webp",
+      "characterCount": 18,
+      "palette": {
+        "start": "#cdf564",
+        "end": "#551ed8"
+      }
+    },
+    {
+      "id": "avatar-legends-the-fighting-game",
+      "name": "Avatar Legends: The Fighting Game",
+      "gameVersion": "4.5",
+      "totalSizeBytes": 663774,
+      "logoPath": "avatar-legends-the-fighting-game/logo.webp",
+      "characterCount": 12,
+      "palette": {
+        "start": "#e86a17",
+        "end": "#1b75bc"
+      }
+    },
+    {
+      "id": "blazblue-central-fiction",
+      "name": "BlazBlue: Central Fiction",
+      "gameVersion": "2.10.3",
+      "totalSizeBytes": 13048492,
+      "logoPath": "blazblue-central-fiction/logo.webp",
+      "characterCount": 36,
+      "palette": {
+        "start": "#1b75d0",
+        "end": "#b91c3a"
+      }
+    },
+    {
+      "id": "dead-or-alive-6-last-round",
+      "name": "DEAD OR ALIVE 6 Last Round",
+      "gameVersion": "1.20",
+      "totalSizeBytes": 7154042,
+      "logoPath": "dead-or-alive-6-last-round/logo.webp",
+      "characterCount": 32,
+      "palette": {
+        "start": "#d61f2c",
+        "end": "#12264f"
+      }
+    },
+    {
+      "id": "dragon-ball-fighterz",
+      "name": "Dragon Ball FighterZ",
+      "gameVersion": "1.50",
+      "totalSizeBytes": 6871418,
+      "logoPath": "dragon-ball-fighterz/logo.webp",
+      "characterCount": 45,
+      "palette": {
+        "start": "#f58216",
+        "end": "#c8191e"
+      }
+    },
+    {
+      "id": "fatal-fury-city-of-the-wolves",
+      "name": "FATAL FURY: City of the Wolves",
+      "gameVersion": "3.5.3",
+      "totalSizeBytes": 11264012,
+      "logoPath": "fatal-fury-city-of-the-wolves/logo.webp",
+      "characterCount": 35,
+      "palette": {
+        "start": "#ef378b",
+        "end": "#4a0e78"
+      }
+    },
+    {
+      "id": "granblue-fantasy-versus-rising",
+      "name": "Granblue Fantasy Versus: Rising",
+      "gameVersion": "2.63",
+      "totalSizeBytes": 68069258,
+      "logoPath": "granblue-fantasy-versus-rising/logo.webp",
+      "characterCount": 40,
+      "palette": {
+        "start": "#1d91ea",
+        "end": "#172578"
+      }
+    },
+    {
+      "id": "guilty-gear-strive",
+      "name": "Guilty Gear -Strive-",
+      "gameVersion": "2.04",
+      "totalSizeBytes": 15025542,
+      "logoPath": "guilty-gear-strive/logo.webp",
+      "characterCount": 35,
+      "palette": {
+        "start": "#ce1717",
+        "end": "#2a1115"
+      }
+    },
+    {
+      "id": "invincible-vs",
+      "name": "Invincible VS",
+      "gameVersion": "12.08.2026",
+      "totalSizeBytes": 22083668,
+      "logoPath": "invincible-vs/logo.webp",
+      "characterCount": 22,
+      "palette": {
+        "start": "#f7d02c",
+        "end": "#00a6ed"
+      }
+    },
+    {
+      "id": "marvel-tokon-fighting-souls",
+      "name": "MARVEL Tōkon: Fighting Souls",
+      "gameVersion": "1.005.000",
+      "totalSizeBytes": 10289138,
+      "logoPath": "marvel-tokon-fighting-souls/logo.webp",
+      "characterCount": 21,
+      "palette": {
+        "start": "#ed1e25",
+        "end": "#18aaf7"
+      }
+    },
+    {
+      "id": "melty-blood-type-lumina",
+      "name": "Melty Blood: Type Lumina",
+      "gameVersion": "1.50",
+      "totalSizeBytes": 2786308,
+      "logoPath": "melty-blood-type-lumina/logo.webp",
+      "characterCount": 22,
+      "palette": {
+        "start": "#c41e3a",
+        "end": "#1e2a5e"
+      }
+    },
+    {
+      "id": "mortal-kombat-11",
+      "name": "Mortal Kombat 11",
+      "gameVersion": "1.30",
+      "totalSizeBytes": 5730610,
+      "logoPath": "mortal-kombat-11/logo.webp",
+      "characterCount": 37,
+      "palette": {
+        "start": "#f5a623",
+        "end": "#8c1414"
+      }
+    },
+    {
+      "id": "mortal-kombat-x",
+      "name": "Mortal Kombat X",
+      "gameVersion": "1.0",
+      "totalSizeBytes": 6380396,
+      "logoPath": "mortal-kombat-x/logo.webp",
+      "characterCount": 33,
+      "palette": {
+        "start": "#d49b27",
+        "end": "#1a1a1a"
+      }
+    },
+    {
+      "id": "rivals-of-aether-ii",
+      "name": "Rivals of Aether II",
+      "gameVersion": "1.8.2",
+      "totalSizeBytes": 38335992,
+      "logoPath": "rivals-of-aether-ii/logo.webp",
+      "characterCount": 18,
+      "palette": {
+        "start": "#f0a518",
+        "end": "#1b2a78"
+      }
+    },
+    {
+      "id": "street-fighter-6",
+      "name": "Street Fighter 6",
+      "gameVersion": "12.17.2026",
+      "totalSizeBytes": 17986466,
+      "logoPath": "street-fighter-6/logo.webp",
+      "characterCount": 32,
+      "palette": {
+        "start": "#e6196b",
+        "end": "#0077d6"
+      }
+    },
+    {
+      "id": "tekken-6",
+      "name": "TEKKEN 6",
+      "gameVersion": "1.0",
+      "totalSizeBytes": 1771802,
+      "logoPath": "tekken-6/logo.webp",
+      "characterCount": 41,
+      "palette": {
+        "start": "#c81d25",
+        "end": "#1c1f2b"
+      }
+    },
+    {
+      "id": "tekken-7",
+      "name": "TEKKEN 7",
+      "gameVersion": "5.10",
+      "totalSizeBytes": 15973244,
+      "logoPath": "tekken-7/logo.webp",
+      "characterCount": 51,
+      "palette": {
+        "start": "#e63917",
+        "end": "#1e3a8a"
+      }
+    },
+    {
+      "id": "tekken-8",
+      "name": "TEKKEN 8",
+      "gameVersion": "3.03.06",
+      "totalSizeBytes": 33353326,
+      "logoPath": "tekken-8/logo.webp",
+      "characterCount": 43,
+      "palette": {
+        "start": "#f50a64",
+        "end": "#3fd1e7"
+      }
+    },
+    {
+      "id": "the-king-of-fighters-xv",
+      "name": "THE KING OF FIGHTERS XV",
+      "gameVersion": "2.51",
+      "totalSizeBytes": 9086898,
+      "logoPath": "the-king-of-fighters-xv/logo.webp",
+      "characterCount": 61,
+      "palette": {
+        "start": "#00a8e8",
+        "end": "#e6194b"
+      }
+    },
+    {
+      "id": "under-night-in-birth-ii-sys-celes",
+      "name": "Under Night In-Birth II Sys:Celes",
+      "gameVersion": "1.43",
+      "totalSizeBytes": 9499636,
+      "logoPath": "under-night-in-birth-ii-sys-celes/logo.webp",
+      "characterCount": 28,
+      "palette": {
+        "start": "#5b2ce0",
+        "end": "#d61f69"
+      }
+    },
+    {
+      "id": "vampire-savior",
+      "name": "Vampire Savior",
+      "gameVersion": "1.0",
+      "totalSizeBytes": 1358630,
+      "logoPath": "vampire-savior/logo.webp",
+      "characterCount": 15,
+      "palette": {
+        "start": "#5c167a",
+        "end": "#b91c28"
+      }
+    },
+    {
+      "id": "virtua-fighter-5-revo-world-stage",
+      "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+      "gameVersion": "1.12",
+      "totalSizeBytes": 5326140,
+      "logoPath": "virtua-fighter-5-revo-world-stage/logo.webp",
+      "characterCount": 20,
+      "palette": {
+        "start": "#1f4ea8",
+        "end": "#d6a53a"
+      }
+    },
+    {
+      "id": "virtua-fighter-crossroads",
+      "name": "Virtua Fighter Crossroads",
+      "gameVersion": "TBD",
+      "totalSizeBytes": 418098,
+      "logoPath": "virtua-fighter-crossroads/logo.webp",
+      "characterCount": 2,
+      "palette": {
+        "start": "#e6192e",
+        "end": "#0d1b3e"
+      }
+    }
+  ]
+}

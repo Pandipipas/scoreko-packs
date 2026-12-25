@@ -1,0 +1,30 @@
+{
+  "id": "vampire-savior",
+  "name": "Vampire Savior",
+  "gameVersion": "1.0",
+  "palette": {
+    "start": "#5c167a",
+    "end": "#b91c28"
+  },
+  "defaultPair": {
+    "left": "demitri",
+    "right": "morrigan"
+  },
+  "characters": [
+    {"name": "Anakaris", "slug": "anakaris", "dlc": false, "sizeBytes": 114890, "sha256": "4cb6f79b7d243bd090a134ddc56cf1e9cc4ea1675b6fe8133a328abd47a0caf0", "thumbSha256": "a8adb06096b40b219125fc1192933899e7213d6bb1891187137d83fae7f656f3"},
+    {"name": "B.B. Hood", "slug": "bb-hood", "dlc": false, "sizeBytes": 74872, "sha256": "70dce9b7c676e6feb34b410627895289a8bf30ef190c40bf7c1b945cb0036c47", "thumbSha256": "c4a7112dd976cb73b1ddf2fbd280befa2e297458dd16a48576aec7acc4f376e1"},
+    {"name": "Bishamon", "slug": "bishamon", "dlc": false, "sizeBytes": 34776, "sha256": "68fe721c25b75286b1c4165334f5c6183b0dd1cb4c5e447c48268a730e8498f2", "thumbSha256": "1c1095f1f166c4405cf894a3b3ba3bfae752350bb2f0cda32a73f9c257d695a6"},
+    {"name": "Demitri Maximoff", "slug": "demitri", "dlc": false, "sizeBytes": 108368, "sha256": "c03da139f4ce33acdd0f4fb14a1ca958bcd260eed8337364aa23938ebbab658b", "thumbSha256": "cd586cb2b9e75ba2034fc0dfa6f2d2ac9de64a9c4b166cc3f03b49cf49ce0ede"},
+    {"name": "Felicia", "slug": "felicia", "dlc": false, "sizeBytes": 128448, "sha256": "e5daa1c501dab32e7cdbb4b41ecbe47dc2a814033941c9ec178fea647c7d6ea7", "thumbSha256": "9a0727818d5fcbafed903bf7337b3170addab259d9f439afdfdd3c8fec102ea5"},
+    {"name": "Hsien-Ko", "slug": "hsien-ko", "dlc": false, "sizeBytes": 26020, "sha256": "9755f1bea46299adb840db0ddb108db34a55a07cf667978b7f70dc74894971f9", "thumbSha256": "4655b4b73b879febb4486cf380d4831e69c8825cda34b09b936c4a57b5f6d562"},
+    {"name": "Jedah Dohma", "slug": "jedah", "dlc": false, "sizeBytes": 35222, "sha256": "852fde6eeb8472ebbccf7485e9d89dc5ac411885fb54403e9394e9c2a9ca3edb", "thumbSha256": "db3a916f8fa4b1588f5eb7335f2ce4f09df201a145bf7f2b111517eb8fd63854"},
+    {"name": "Jon Talbain", "slug": "jon-talbain", "dlc": false, "sizeBytes": 146040, "sha256": "eda4f30bcfdf32b7feaab936fca643edd17ed8c04238cc9feffbeb8d6dcff3e5", "thumbSha256": "f87990f5c3c5b8f673b707782e54ec2d19004bfee334d967c59368a4665eff88"},
+    {"name": "Lilith", "slug": "lilith", "dlc": false, "sizeBytes": 295264, "sha256": "dc8ae025f1915461569862d0b243b113485cb91d8b58a8d767a6b878886e0964", "thumbSha256": "a9abc603b37c63e5a2b6a9012865fa9e5845bd182f40e4e449dd764e27069215"},
+    {"name": "Lord Raptor", "slug": "lord-raptor", "dlc": false, "sizeBytes": 114098, "sha256": "c54c52b9729c9e0d1ac8f42645e789229603324893a5c7765219954f17ad291d", "thumbSha256": "3b839c53b69f01cda6d2c3c8434ba0393ff670a5e903b5a80797006bfe6b3422"},
+    {"name": "Morrigan Aensland", "slug": "morrigan", "dlc": false, "sizeBytes": 89366, "sha256": "e2f5cbdb1326f32e065fdb850f4be41db7ac4b0bdc50173a2f3d67fa8dfcc347", "thumbSha256": "800c4332e616b22a5a438d7b1ac0a3c175699a2e452c67aa5d169564966343d7"},
+    {"name": "Q-Bee", "slug": "q-bee", "dlc": false, "sizeBytes": 23266, "sha256": "23d594786d399418a68942e9777a46344be0c7a9c0f3137e0758abc3a1cfc432", "thumbSha256": "4d213e22158e922d142f0d509a80ca83b940ceb29b15f9b430b8633dfe731879"},
+    {"name": "Rikuo", "slug": "rikuo", "dlc": false, "sizeBytes": 22376, "sha256": "cfbcfed39a343483b0bafbc4373aa56b05aa21d7755be9ddd02841983dfcfa40", "thumbSha256": "d424a0769294cc293aaa1bade79b2721864d571736d55a298ee9b8615bd2f3df"},
+    {"name": "Sasquatch", "slug": "sasquatch", "dlc": false, "sizeBytes": 114992, "sha256": "4a5a05e13e155170e8cea38df89216aa6b6a889d1d85bf782ad2fa8e4d5fbb0d", "thumbSha256": "4e59c847b35c796b3b1d96f690e6f365f6364bec42946cb2e1acefc28d24b791"},
+    {"name": "Victor von Gerdenheim", "slug": "victor", "dlc": false, "sizeBytes": 30632, "sha256": "32d5778c478bc83bad0874e483dd20d4a14e52d85f5f02f4e44578e8c28e31bb", "thumbSha256": "cb8af9c5943817fe2d6c1ee5dd26f84e21dc24a7c27019588e158860450f36db"}
+  ]
+}

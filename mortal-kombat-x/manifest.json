@@ -1,0 +1,49 @@
+{
+  "id": "mortal-kombat-x",
+  "name": "Mortal Kombat X",
+  "gameVersion": "1.0",
+  "steamAppId": 307780,
+  "palette": {
+    "start": "#d49b27",
+    "end": "#1a1a1a"
+  },
+  "defaultPair": {
+    "left": "scorpion",
+    "right": "sub-zero"
+  },
+  "characters": [
+    {"name": "Alien", "slug": "alien", "dlc": true, "sizeBytes": 74452, "sha256": "c2b7fa49b05d376dd72e22e8f75c950c0a40184f47298e8352eaadfd5b57394a", "thumbSha256": "64a00f22fa2230462de42d4985c548469a0e3e5a998720ca67b1b3601be0e04b"},
+    {"name": "Bo' Rai Cho", "slug": "bo-rai-cho", "dlc": true, "sizeBytes": 138590, "sha256": "76cf09bc7e999fed90dc7e8c283ebdfb5bed558a18b26bfc969426e3222badcd", "thumbSha256": "3540c42167d0d0cd9e586116ca44dd2c46aa320ccb16b2fdb24f18b5aa592bb6"},
+    {"name": "Cassie Cage", "slug": "cassie-cage", "dlc": false, "sizeBytes": 157934, "sha256": "20c8f7b50324e08e537b463b80170aad2d69322562e75f4a98645662a2e4a5f9", "thumbSha256": "679e05f247eb8846da7fac233c9b7dcc008e2bc918d9bcfa10bb293f3d8a7e5b"},
+    {"name": "D'Vorah", "slug": "dvorah", "dlc": false, "sizeBytes": 207960, "sha256": "8ff9e54bdb37a70f2859a652f747418f773834b76d6084e404653f944369dd55", "thumbSha256": "8cbcb4296b64b797b7e65b6cefe9bc5bcb7df54b5ca2888339e89f17b9c0eac5"},
+    {"name": "Ermac", "slug": "ermac", "dlc": false, "sizeBytes": 234046, "sha256": "4bea7fc1dc86693da91a888a65953deb01306030a5b98bdecfd8d083e8ac9049", "thumbSha256": "702073c0fedfb2a8c3515ec8658933b224b99e91190c468506fa0514df9c72d4"},
+    {"name": "Erron Black", "slug": "erron-black", "dlc": false, "sizeBytes": 200794, "sha256": "0d421568962dc99ef014897eb67bd7a7d21b8e0a165c6ddb1916a64e2ebaf556", "thumbSha256": "0df4a6be6f6747081a015c5a582aa35bb70740c25cd78d4d7b623ec1691714e7"},
+    {"name": "Ferra/Torr", "slug": "ferra-torr", "dlc": false, "sizeBytes": 228810, "sha256": "f6a4a4f882cea62e419ec1affe1484b22f32bf0ac653fa042104f956eaaebd73", "thumbSha256": "d264ae5d48331c4985f3a52af2bfec0523ebc81b4ef6dbd7060832b99afc40c8"},
+    {"name": "Goro", "slug": "goro", "dlc": true, "sizeBytes": 243716, "sha256": "bf4171e68878fdbc46b78f567f7956d37551a710ffc17c6cfe02d0f25367ed83", "thumbSha256": "68b20f22381338c203e25004c77cc04197a773f3e1c4cba77a6e3ac6fa41c187"},
+    {"name": "Jacqui Briggs", "slug": "jacqui-briggs", "dlc": false, "sizeBytes": 171318, "sha256": "5d824f358afc3651e229461aae21483605d757cf279d42d9d77de245beeb26ad", "thumbSha256": "593ab47d0a86a984c156e6060cad698f5e8e0a482fee451af0474bd5ff8a0d5f"},
+    {"name": "Jason Voorhees", "slug": "jason-voorhees", "dlc": true, "sizeBytes": 210046, "sha256": "9f70d6c8883aec5b971d11cd6d9d79bc9b0fec063b3f2a2bef0f59a789d0193d", "thumbSha256": "850fdaf4f9f3d0001015e92c72cfd1225b77463e6c8864755e3fd696e478db2b"},
+    {"name": "Jax", "slug": "jax", "dlc": false, "sizeBytes": 240656, "sha256": "b9853d79ca3fd2b2d192b602f4da4d2706a7c360e4af146e573090487d690be8", "thumbSha256": "f4188bc1cf11c7e4f862d85c266f9aedee96d02e22877ff6b0d626d871613eea"},
+    {"name": "Johnny Cage", "slug": "johnny-cage", "dlc": false, "sizeBytes": 126288, "sha256": "0cf226803d30654c2587cc8eef5e12a3ae0839bfd9284e25552e7a009bc4a9bc", "thumbSha256": "c16c012e4d9cd80788809b8624884ab0b2e259816f789d6640b27a96c3fddb84"},
+    {"name": "Kano", "slug": "kano", "dlc": false, "sizeBytes": 175816, "sha256": "6ee9e0f670eb4030804590350ccd6b42eae8e52dcf621c9cb6e294558307c504", "thumbSha256": "3822b742e295f2765340857f48b1b553ca663c224f641c950484331eaf6cdd81"},
+    {"name": "Kenshi", "slug": "kenshi", "dlc": false, "sizeBytes": 187810, "sha256": "c8d675b6447cdc8f527acca53331d9586727e965013a898ceb60a444c75dfc7f", "thumbSha256": "d086645809bddcdaf9a1a13effe93c7437cec08695c265fc42ae11dabba94beb"},
+    {"name": "Kitana", "slug": "kitana", "dlc": false, "sizeBytes": 213568, "sha256": "7d159d8f9bce17d0214fce4be32ce4a7792d3c5e12817d1742d5620a39867922", "thumbSha256": "ff057cbf561525f1875419364b8f773a768a83c090d5e7ba67f2cf172c7728d4"},
+    {"name": "Kotal Kahn", "slug": "kotal-kahn", "dlc": false, "sizeBytes": 235486, "sha256": "cf48e83e90c4210e2a4436d4f37efe29650b23fd91d90b877350c213aa519e9e", "thumbSha256": "21dddaf5bfe3ca2b21045cbb7aba29b185abf096ebc413804807ba4d6c152f4d"},
+    {"name": "Kung Jin", "slug": "kung-jin", "dlc": false, "sizeBytes": 233684, "sha256": "38abb17fa480bd5bc217bfa4c7b1a94ccbe3e62f7e0461a9d4840702f1ac1d69", "thumbSha256": "b9bf537ba975ff23384f36a385ccd9a90f8638a749cb51c27da6437acd1b6fd2"},
+    {"name": "Kung Lao", "slug": "kung-lao", "dlc": false, "sizeBytes": 177306, "sha256": "ea7f22fb199f2bec07aa1dbd7bc79da6a3f540aeb72db02b9bfbb0dbb354f34d", "thumbSha256": "3e6c5893c32e52fa4aa83b446bc560a0dee0f0ee59127e59daa2b2a531083012"},
+    {"name": "Leatherface", "slug": "leatherface", "dlc": true, "sizeBytes": 76654, "sha256": "70109584cc194b5bece11d0b22307c58d1f026525d01106ae1f1efd9b948044a", "thumbSha256": "0094b93213822c72890906bbf93ef1456be45bd51c71aa809791bd8c9921f9ec"},
+    {"name": "Liu Kang", "slug": "liu-kang", "dlc": false, "sizeBytes": 150712, "sha256": "8f498db21e71f333a15fa97474bb135a504c8509abeb5f91566bd266cbaf2bab", "thumbSha256": "5d067ad4d9c71a8fb531eeddd6f33ddb6ae8b68903a91948bb12c551d673499d"},
+    {"name": "Mileena", "slug": "mileena", "dlc": false, "sizeBytes": 164916, "sha256": "bd181e453fb144af36a72709b8079ba0dcffb4ceedf0bfa439dde5d9796711d2", "thumbSha256": "ad0f05711e41990e64c2c4b183de210808b5c558df5b3c3a25a4f49b514987f5"},
+    {"name": "Predator", "slug": "predator", "dlc": true, "sizeBytes": 153164, "sha256": "27a9b77cfbc37058790f3f365731f8e92df8f670f762dc9833046623ab84ff6c", "thumbSha256": "c894f98fd7e36b65bd1b4fd88125f88add4016cead673470a85c58a3c9cd8ac5"},
+    {"name": "Quan Chi", "slug": "quan-chi", "dlc": false, "sizeBytes": 224390, "sha256": "ec6dbe5cc4568760b8c4ca61dcdf664d2182d16857e710c8072678fa14d37339", "thumbSha256": "e6266905c50916875604d5c9d8bea0f3f2d1c2203c0de4d2214711460de33465"},
+    {"name": "Raiden", "slug": "raiden", "dlc": false, "sizeBytes": 366702, "sha256": "8a3facc700bbf7ce25e02489d53fb539bb879ed5ae848d09598baabbdee56186", "thumbSha256": "31481f7ba4a81b6270e1a4eb879d328387a52d8794720c0aca8873a23648ca66"},
+    {"name": "Reptile", "slug": "reptile", "dlc": false, "sizeBytes": 391436, "sha256": "0cfb519bd2a1c1e0bd01608703e1a9f71e9bbca06f200ae7a01f02f1d7d98a53", "thumbSha256": "3f35869d47adcaa549eb393a87ebdafae445fb54abf8abf45f6f662d2ef20041"},
+    {"name": "Scorpion", "slug": "scorpion", "dlc": false, "sizeBytes": 157950, "sha256": "30ecfa5ea48a9e183d23cb5ae9573e2f01a9024be909302e5eba9abb7fe2cb74", "thumbSha256": "66e0494f4089d2ab0cd1213ba510d7ab30b148664c2950fff66c0ca1d8e673e7"},
+    {"name": "Shinnok", "slug": "shinnok", "dlc": false, "sizeBytes": 195176, "sha256": "3dfa504ca524bd2e09c4050f7f741586a62d66d622b351dca4134b5068f51a4a", "thumbSha256": "6095417ed4d815cfe924582168697e616cdf609494bc5d41ac00d4ed1fce27f8"},
+    {"name": "Sonya Blade", "slug": "sonya-blade", "dlc": false, "sizeBytes": 195226, "sha256": "a22a7ed90d630c058b7d78b00eea93aa18e052f1cab336a87a872b32754d7388", "thumbSha256": "d43e7849d24220fc8f9eda8581f0c6595a0b7f4078f811427d35e8d1311d781a"},
+    {"name": "Sub-Zero", "slug": "sub-zero", "dlc": false, "sizeBytes": 231356, "sha256": "ec87100c753367d0fc2356aa85537ac27a1cf4d19ade2ee94e3b1bbf847436ca", "thumbSha256": "023ea34fcd6efb45a9461a2ac5153aabf3dd9c9b4c7a088a4dac6c5d7092da13"},
+    {"name": "Takeda", "slug": "takeda", "dlc": false, "sizeBytes": 212974, "sha256": "9f2ed36df618d59a937ddae3bd1b7b170945b667314c167d800b108eecb77ea5", "thumbSha256": "b4c5cc1382ea9519c943ed2cb06e3ccaa6b4e91f27331d7a5712f82a1b41c9ed"},
+    {"name": "Tanya", "slug": "tanya", "dlc": true, "sizeBytes": 102404, "sha256": "0ffea1790baad94d4757db4ef6f3e4904510173de43c20f5f0e66ca48e261a6c", "thumbSha256": "c20c97ebe81ee4d23cce37fec7e471b71beb7e9ec8ceb93d252d4c24fec71250"},
+    {"name": "Tremor", "slug": "tremor", "dlc": true, "sizeBytes": 169572, "sha256": "1907633ade68d313c993ccebecbee00c7cd5545d8c30e42b5c1bc99a41b8fbbb", "thumbSha256": "4807188989bea827481aa699b6eead7de0b0fe7c046e786bfa849c3032685ec2"},
+    {"name": "Triborg", "slug": "triborg", "dlc": true, "sizeBytes": 129484, "sha256": "30f71339035357bd40379bc0a5f066c51f91c9dbdc6add03b504b0f51ddeff03", "thumbSha256": "0de8f5c5fab914c56e8c6c9cdb420438693ab88b7804acecdfd3d224ae9996e5"}
+  ]
+}

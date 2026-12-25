@@ -1,0 +1,52 @@
+{
+  "id": "fatal-fury-city-of-the-wolves",
+  "name": "FATAL FURY: City of the Wolves",
+  "gameVersion": "3.5.3",
+  "steamAppId": 2492040,
+  "palette": {
+    "start": "#ef378b",
+    "end": "#4a0e78"
+  },
+  "defaultPair": {
+    "left": "andy-bogard",
+    "right": "terry-bogard"
+  },
+  "totalSizeBytes": 11020550,
+  "characters": [
+    {"name": "Andy Bogard", "slug": "andy-bogard", "dlc": false, "sizeBytes": 262660, "sha256": "b594a6dd34cf5e3249013ba8b07b2628769951d8af270469adbe30d7e33e204a", "thumbSha256": "7e1ce76d754a5a49088024505c2ea312f7199537410de4bb5369f909c0d91e79"},
+    {"name": "B. Jenet", "slug": "b-jenet", "dlc": false, "sizeBytes": 428894, "sha256": "4e5c7d8ea0f32241be9f169c3b671c91a334b13dc2f62461c3c346acb9f7a29a", "thumbSha256": "ea0754d966a6dffc5c8bb721fcad61ca227b954bcf01728d967ffd4b002a0147"},
+    {"name": "Billy Kane", "slug": "billy-kane", "dlc": false, "sizeBytes": 302356, "sha256": "a1ce13a18a7cf30922ccdb547a333351b5fb0b7a16edb5030fb193759d058ab9", "thumbSha256": "a2043214b9bf5dbf5c6d74e5eb209502eff4bbcf7d3f1bbc58fdc57e6c62058a"},
+    {"name": "Blue Mary", "slug": "blue-mary", "dlc": false, "sizeBytes": 296156, "sha256": "0e8b640044ce0e795602d4d0d619a8b070152cea8478f42b9a1bd1937903ef12", "thumbSha256": "009d9db2f47b052394f03168543e0c05834e7b11eb08d04e2a72718762bdbd64"},
+    {"name": "Chun-Li", "slug": "chun-li", "dlc": true, "sizeBytes": 297372, "sha256": "67d718be7a59a7818094376fd26cd3c380f20e9198540b81595fb59183dacfd4", "thumbSha256": "5e1a5e5b01d3c17da3fe4f7d261fc6b6a95b1a4c7d8c3ca6e52dae46927dd9b9"},
+    {"name": "Cristiano Ronaldo", "slug": "cristiano-ronaldo", "dlc": true, "sizeBytes": 274982, "sha256": "7778fd5e9080201dace7af46e01c0f3d8b33ffb866c866fee415675718b63afa", "thumbSha256": "9aed9b6564dd0e8b7d9eef4366a3e8abf3d65bd1c483057e54afad80b5b1ea05"},
+    {"name": "Draken", "slug": "draken", "dlc": true, "sizeBytes": 364322, "sha256": "fe376b172863abced96835a1760fe1a40ecb41404fd217be4fbe2fcaa7b3b418", "thumbSha256": "9a20fccf6878810c2713f9e6f5440f63f752d646fc2792a7e20d78797db9644a"},
+    {"name": "Duck King", "slug": "duck-king", "dlc": true, "sizeBytes": 394534, "sha256": "b61a95ca7591aad4e2399418a6815164ac9e10f7d1a0b8a37581131860bede2f", "thumbSha256": "dc39465e65f04b47e38f4814905917ca34dabc5a820ba8e32e0c0fba232d411a"},
+    {"name": "Gato", "slug": "gato", "dlc": false, "sizeBytes": 265858, "sha256": "2666401a0c283536f022d9b28c2541f3a3b9f423c7ea6a19ce33942d92e1d202", "thumbSha256": "4b74754a9782db54ea4967fa43a715da4be13119fb275ea65826c8b4cfe2ce77"},
+    {"name": "Hokutomaru", "slug": "hokutomaru", "dlc": false, "sizeBytes": 276178, "sha256": "acc74ec9b9c4a5c517c98b3a099471bfaef4bb03e2b779f983727aa738e0729b", "thumbSha256": "8be0be781a536f9cd8cfc612365ebf2d9ac5428720e0994fb1e0e4be18690589"},
+    {"name": "Hotaru Futaba", "slug": "hotaru-futaba", "dlc": false, "sizeBytes": 276254, "sha256": "995c211e9a961af9ac1d09053046a91a6057d093afdb3a14a7d5fe79d784266e", "thumbSha256": "6b489f863f35a1807054310a419a1960510a6a92b0c0dcd30b0f441bf5af4d95"},
+    {"name": "Joe Higashi", "slug": "joe-higashi", "dlc": false, "sizeBytes": 203036, "sha256": "58bd6b7e6045aecad6670b56fa61f69aeb915b6e73564bb001971f9e978a05a8", "thumbSha256": "40e3aaa336e57592e07969799ddd70040eb81374727650fadb5c69d723e426bb"},
+    {"name": "Kain R. Heinlein", "slug": "kain-r-heinlein", "dlc": false, "sizeBytes": 228234, "sha256": "a8a609a815656e1ec9f1ea07ff285eb0708f42438092457e7d8d8cb0bc49a104", "thumbSha256": "0e6115a709985131086ed1318f3f1c26220daef50bd51c8122421099f323f8e8"},
+    {"name": "Ken Masters", "slug": "ken-masters", "dlc": true, "sizeBytes": 399980, "sha256": "b7237240b500c6d80d65ff0bcedae003b296463ec3ff579f717def9e451bfb92", "thumbSha256": "011b8848a8c73c40b17ee603821dd89e29570ed2fa8341e1896896b47d6ec4da"},
+    {"name": "Kenshiro", "slug": "kenshiro", "dlc": true, "sizeBytes": 186866, "sha256": "80876a912daa191d64266a8a397cf55694752ba7df3e3f3679d88a6da3c3def2", "thumbSha256": "f18faef32e152c2d5d045d8e65ab1c7ee8b76aa6670d3d3f915764508d1c4142"},
+    {"name": "Kevin Rian", "slug": "kevin-rian", "dlc": false, "sizeBytes": 407110, "sha256": "f88d4a82ffda5193921dc9101c8d9287948883df733c94ac589ec655db1f03e3", "thumbSha256": "772a5993dd5cafbdec302740f2f9b0c224d7c792691d8d2425753e88cb215565"},
+    {"name": "Kim Dong Hwan", "slug": "kim-dong-hwan", "dlc": false, "sizeBytes": 277204, "sha256": "42a36603f2560fdadf0136d207ac5f1db4b7b7ce6b54f022cffad42383bbf595", "thumbSha256": "6268c62936bdc66e720f08c63f99263916f606dac4176105bace5d36ece07544"},
+    {"name": "Kim Jae Hoon", "slug": "kim-jae-hoon", "dlc": false, "sizeBytes": 302786, "sha256": "007613d2647766259662ecee1d7b9f0686d8f7d7d6c3e81bc9f85137424a15be", "thumbSha256": "ebfe1d94f4176075a27235d0ae8a94ea2a02ee62ff322106723b543eb1d0bef3"},
+    {"name": "Kim Kaphwan", "slug": "kim-kaphwan", "dlc": true, "sizeBytes": 481278, "sha256": "250be1a999225b53a876afc0442a21f4d8db8612e2fa216506b7501bfd51906c", "thumbSha256": "92c5490c0d8d585bb4d9a904db85243d62a89de25f8035ea4a082cf89bd8c19b"},
+    {"name": "Laocorn Gaudeamus", "slug": "laocorn-gaudeamus", "dlc": true, "sizeBytes": 123996, "sha256": "168f7a713936ef1a77ea0f3c6cce2a268e01ca685e9ba355a4c9a1fa74b74567", "thumbSha256": "98bbedab0b729783bf7603c24615be395b66a2d90f8105085f21a3bb197f7bbf"},
+    {"name": "Mai Shiranui", "slug": "mai-shiranui", "dlc": false, "sizeBytes": 255492, "sha256": "ffb12cc76ae33ca715a7b669e41c50759d0a2b8154b429772cc9831a31d470cc", "thumbSha256": "b74f28da26f61571c58a5b10bcb3664722e8b69c065982c967cfb6d19c727a37"},
+    {"name": "Marco Rodrigues", "slug": "marco-rodrigues", "dlc": false, "sizeBytes": 394844, "sha256": "aa42f4875818d38510e5fa803eba785c0d8d05055dc4e4e4be8c7adbfff7ec7e", "thumbSha256": "bcf99be5e8ef6b0d0f747dc4d9cd65af6d2b8a00ac576035764b19c16ac74908"},
+    {"name": "Mikey", "slug": "mikey", "dlc": true, "sizeBytes": 278996, "sha256": "555404c84cab6293f17cf3e2ae8cb7b92dc9c282b3d6c51f80df9d1dfbdee18b", "thumbSha256": "0e2ea636b33803083325af8ecd41e5712e17f9d99dedf319446f0d393c6fde6a"},
+    {"name": "Mr. Big", "slug": "mr-big", "dlc": false, "sizeBytes": 372788, "sha256": "0577e2545bbb673c37f96f87c0f47435ff310fc3ad4e6904a875a12c9622ae64", "thumbSha256": "3eb02838cd38a59a6ee6430ba89311bc439e6315d04725c764f26a935e626bcc"},
+    {"name": "Mr. Karate III", "slug": "mr-karate-iii", "dlc": true, "sizeBytes": 259370, "sha256": "bc076eca8c2eabb7e3e3e3ff6c6776e482717e62d2b0924a48c5396ea7b7cd5f", "thumbSha256": "5ea5d046fb6712660210113ec4b25f8d15be2075d36a2371577d07c4209f96ba"},
+    {"name": "Nightmare Geese", "slug": "nightmare-geese", "dlc": true, "sizeBytes": 403806, "sha256": "c69d45a126c96bd3f6a8c5b22675d5ec77b0e954268e0dc631ff631f1295d73a", "thumbSha256": "e1ec13311272853d6da07349fe4a583107697370b53607df43927e6d877493ae"},
+    {"name": "Preecha", "slug": "preecha", "dlc": false, "sizeBytes": 432210, "sha256": "2ff0f31655e016423a6ee458162a732bcadf3a7c2017c163bf04fa076617b0cb", "thumbSha256": "22bfd7a0e62dfb1c32a9d52ff837a1dc8872142ff891f93d4cd03e72d5763176"},
+    {"name": "Reina", "slug": "reina", "dlc": true, "sizeBytes": 121156, "sha256": "8f791d2574c83756b6de9e995f1e030a573e05a31edc74a259a2691f93364563", "thumbSha256": "48f08b5ca9a15d31e695d1ebd0c6ce9b98210ab8471a44c7046c43ef69f75e8f"},
+    {"name": "Rick Strowd", "slug": "rick-strowd", "dlc": true, "sizeBytes": 444396, "sha256": "8e1c2c97b1cf7c8db27f756bd73f16e1b079925278f62163ad801d25f3ffa8f2", "thumbSha256": "6f58e42093aba264340e8986b5bf0d5088756786ce0b38564a892516948ca1ea"},
+    {"name": "Rock Howard", "slug": "rock-howard", "dlc": false, "sizeBytes": 275320, "sha256": "4cd9cb11915d77e2058c43618529c1d39e80c04305bd01be99f5b1131681024c", "thumbSha256": "6053cb019906dbc5eebd188fc90520eb0f54caafc8f58104141ba0bcc2b556a1"},
+    {"name": "Salvatore Ganacci", "slug": "salvatore-ganacci", "dlc": true, "sizeBytes": 314864, "sha256": "5a16467e87fcc5ed64c9ea9ec535d068e714e28a95a0a66693bffc5e1309be26", "thumbSha256": "1c2b98bb849ca225dad30c031a86075dc58d66bde4f62152a05b024b7fd89248"},
+    {"name": "Terry Bogard", "slug": "terry-bogard", "dlc": false, "sizeBytes": 342344, "sha256": "6aec95bdc2431a182bd69b85a7ceef71f17fbb349685fa789fb74a969120c01f", "thumbSha256": "1a20c6e1ac72bec3897f6e4b4d3e4c88e9be2af0a0f769b41e506ff372fa028b"},
+    {"name": "Tizoc", "slug": "tizoc", "dlc": false, "sizeBytes": 454478, "sha256": "209e5bf4d524ef4415c5b093d8d1091ed0fe6b71b242392fc6183baafcd96218", "thumbSha256": "326030fc6a5728d053cd1959ab212e36972255bfca69367cd89196ae74738ec7"},
+    {"name": "Vox Reaper", "slug": "vox-reaper", "dlc": true, "sizeBytes": 322178, "sha256": "0390ee25948766f2fcf44b6976f0303defaf4bb39cdbf180293f0b463f60918c", "thumbSha256": "c215b6baba232132e254ccd851d1ff464e076cd80c4b3457dfb2854e2286ad41"},
+    {"name": "Wolfgang Krauser", "slug": "wolfgang-krauser", "dlc": false, "sizeBytes": 541714, "sha256": "2e7d793e36ab8f29739eb45a6554b08e82ab6a012e2180d4dc1c34045d1b1f75", "thumbSha256": "0f4524017691f61409660c55c31144916cc3eb1bb12b94380b6da9c7f76c20c1"}
+  ]
+}

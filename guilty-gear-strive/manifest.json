@@ -1,0 +1,51 @@
+{
+  "id": "guilty-gear-strive",
+  "name": "Guilty Gear -Strive-",
+  "gameVersion": "2.04",
+  "steamAppId": 1384160,
+  "palette": {
+    "start": "#ce1717",
+    "end": "#2a1115"
+  },
+  "defaultPair": {
+    "left": "sol-badguy",
+    "right": "ky-kiske"
+  },
+  "characters": [
+    {"name": "A.B.A", "slug": "a-b-a", "dlc": true, "sizeBytes": 860004, "sha256": "6fe48073d51434fe1b94354637051cb0d42e73b5dd36c221336bb7674cca3cc5", "thumbSha256": "15e5120abda48d10d1996287c4f47c98ed5f54a2fa04b808ad43ff64aabff299"},
+    {"name": "Anji Mito", "slug": "anji-mito", "dlc": false, "sizeBytes": 538504, "sha256": "fad217b771832391b119eca449b255a5c09021c1c96e136319118493bf0690af", "thumbSha256": "39cd0113b025894133415085e5337fdcd3ea9ba12d272c69cc37ec5874dcec87"},
+    {"name": "Asuka R.", "slug": "asuka-r", "dlc": false, "sizeBytes": 638938, "sha256": "d7b7d6d6b79a4786c666013d2d901c85b9606f5fd17a7ff1880f090560d3a11b", "thumbSha256": "cd0515f24d64553fd5c6ad129fe7917db313b764cab95dc63c6b6e40ae309014"},
+    {"name": "Axl Low", "slug": "axl-low", "dlc": false, "sizeBytes": 422466, "sha256": "0cc500f14242a5c48c28242134d0fc61a00496cbb8081902aaea96a986a2582c", "thumbSha256": "c0e516b8fcd185f3592a414197530da102e64f124e734fedf4dc5f2372b8931b"},
+    {"name": "Baiken", "slug": "baiken", "dlc": true, "sizeBytes": 255794, "sha256": "f97426fa91828e14ce2d5d476e68ae0752f99034cd1df7841653a8af55964d57", "thumbSha256": "908c6e0e6150c08a5908b24644c461cf83de4f4c6113dfc15e4787f20eb4869f"},
+    {"name": "Bedman?", "slug": "bedman", "dlc": true, "sizeBytes": 1388942, "sha256": "254436030fe56002bfbdca78665334af17761ab80953d3a18b2e98ecdb70322d", "thumbSha256": "94fe6faf853c2c7ded62c5af8d3a9efbf65422c388a11021b8bf988fa02310fb"},
+    {"name": "Bridget", "slug": "bridget", "dlc": true, "sizeBytes": 792252, "sha256": "5ddaa894c177171a87e863360305233a1e1706916a61bf8eeb2a48aa2d6d9ea7", "thumbSha256": "9653d8ad1ec02909c9c3c35d4ed94b5f0bbcf2e67f62d84391c2ca0fdec77999"},
+    {"name": "Chipp Zanuff", "slug": "chipp-zanuff", "dlc": false, "sizeBytes": 423640, "sha256": "710da231cf37ddb5a4563f3020771e5f4e1e6862923933a0fafd0d63503d4055", "thumbSha256": "f508cc18428f449abb100cb21035f0b9cd034860838d7e45f855912e3a933d85"},
+    {"name": "Dizzy", "slug": "dizzy", "dlc": true, "sizeBytes": 436216, "sha256": "e15049752ebe9a9354620ef4a161b7956c721fd23a66e6f2cbc5a25283955fe9", "thumbSha256": "0e8b2c2db0f6b11effd5ccb9513d8426b985fc34edc08f75b8555ce4cbaf7cc8"},
+    {"name": "Elphelt Valentine", "slug": "elphelt-valentine", "dlc": true, "sizeBytes": 804008, "sha256": "9817da68b77273ba853a9fbcdcc985de2bae85015eaba907118434fee222ae78", "thumbSha256": "6b6f7993507bac478e8e397ea046803c3dffaaa936b5dc7012b8c70615bc56d1"},
+    {"name": "Faust", "slug": "faust", "dlc": false, "sizeBytes": 194104, "sha256": "5c16f1a23af02e0ffb7868f8404b2324af702a122c8b9575840ae3486fc81d27", "thumbSha256": "065de57d2d6d0bd6498bdafdae5a30ed2480d2aa8202ae5f7a4c280345753e3c"},
+    {"name": "Giovanna", "slug": "giovanna", "dlc": false, "sizeBytes": 222924, "sha256": "71605d2e70b7c99b2fa180b510632aa6bb946a68a267b997e9e52e63740a9d5b", "thumbSha256": "e8ba6890a110266282849c32e1c36ea8eb6266d814a09b775e580650e0a2cf09"},
+    {"name": "Goldlewis Dickinson", "slug": "goldlewis-dickinson", "dlc": true, "sizeBytes": 390886, "sha256": "3092dc08f7d00459f72522cf9caec502515366bf371a6e051919cbba1d7562ed", "thumbSha256": "f72d9ca271a5528e1bc6c95c70dbbc9dc765ee20d3c24bbe26e40354375de03c"},
+    {"name": "Happy Chaos", "slug": "happy-chaos", "dlc": true, "sizeBytes": 535766, "sha256": "7c2ca8b9df6ca15d412a145afa874410924c404894d5cdbd0bca309af8887d29", "thumbSha256": "eb4a2dd11b318100dbccf3cf8b5cd2e1f8a8491d1a51033b4b855f86f84298f0"},
+    {"name": "I-No", "slug": "i-no", "dlc": false, "sizeBytes": 437566, "sha256": "7102d792365d96d80f20ab38f910c4890d0fe4d6e76bce6b5d1113a44fef35f1", "thumbSha256": "f7dcd6fe448f671192039da17630f22d0dfd2f8c2bf9f3a8bb2f8ca83e0bdb56"},
+    {"name": "Jack-O", "slug": "jack-o", "dlc": true, "sizeBytes": 243828, "sha256": "71280025db49006ee5f54d60ffd15c0756f4fa6ceb5905506fee96f916d0db60", "thumbSha256": "687ecf2b61b3b223dfdf802802c66ada57e4f01df2ef836be7d104fb9e17ac87"},
+    {"name": "Jam", "slug": "jam", "dlc": true, "sizeBytes": 288286, "sha256": "4d410ce743a72d0d303cff861953d479b8fa01e6f4270adbda81dca496e5171e", "thumbSha256": "1466b3261c9ab9ce2d1c924e0c79f02029f64856e96dab5728b4374a4a58f57b"},
+    {"name": "Johnny", "slug": "johnny", "dlc": true, "sizeBytes": 193844, "sha256": "578d07a96e8081cd9ecf16d4c1610e88cc8f6f0102e51e898319ca2d2f943a6c", "thumbSha256": "393bd5c222d49dc9077fa23f9877ae19412429a01bf2f978f76b6fd35ec4162a"},
+    {"name": "Ky Kiske", "slug": "ky-kiske", "dlc": false, "sizeBytes": 315412, "sha256": "3dacd29081de0dac483bc037d6fddfd11a202a4a9fa3a44dd5d881c4ebf99061", "thumbSha256": "5c8adf164c5a07d5eca6a5857ddc538280830439ff8748f92e271bbab2913398"},
+    {"name": "Leo Whitefang", "slug": "leo-whitefang", "dlc": false, "sizeBytes": 242242, "sha256": "b41b4b0902a4910de4524d81f504df532d5c55bf9f2f4a08f4cb34f1c2129cba", "thumbSha256": "8811bda8ebb1c1dd6c6674f567b95b4a11387ad27e7507c35d42c810fbf22d5d"},
+    {"name": "Lucy", "slug": "lucy", "dlc": true, "sizeBytes": 291570, "sha256": "fdffe0e27518c7d09ed703cebd79b4fecc15992a22d542d02621d15671ce6249", "thumbSha256": "2836c99d36762e572d3c72a9998f177128d0f6481e8c2043eb6139bf3bc8bf6f"},
+    {"name": "May", "slug": "may", "dlc": false, "sizeBytes": 293970, "sha256": "322d3dfb8e327436989da1bf673f72723de3dfeee278243109a9dfb9e44481d9", "thumbSha256": "3c9e06174c7adb35b2d1053b0a385d3fecec472bdb0cbd8334a5c4b02b2205e6"},
+    {"name": "Millia Rage", "slug": "millia-rage", "dlc": false, "sizeBytes": 202094, "sha256": "dea6f35cebf93901da8610ea48a225ecbf915c6e3e9252a90d605a4f26f79896", "thumbSha256": "87b44edbe9a49447563f03a618fc0754212f66c8cb55fb0f8ab1483bd571693f"},
+    {"name": "Nagoriyuki", "slug": "nagoriyuki", "dlc": false, "sizeBytes": 205924, "sha256": "ceae2e75bca8f4159b759091f073456120974720cd79ef975d3213e79b5a8668", "thumbSha256": "7c323e199165660de2a62cf75b82627deb1a583820b9b327e211adfaf5fc96fb"},
+    {"name": "Potemkin", "slug": "potemkin", "dlc": false, "sizeBytes": 538732, "sha256": "38fcab62abfd42706e4df8c368cc5a2c3d14029d2675f838d4e8fec94ea85d63", "thumbSha256": "7072bc30a885367d7b0dfa64bd3a780ca73072a3a5b1f3647e3dad6d24af5585"},
+    {"name": "Ragna the Bloodedge", "slug": "ragna-the-bloodedge", "dlc": true, "sizeBytes": 176780, "sha256": "d20a67b26a61654bda20c00c4445e5a6361ef4208c82808eeedf32800d0435c5", "thumbSha256": "08aef0b6a1dd8bebe10a370e9250bd0cc623d3153f34c048c6417bb49dae9a51"},
+    {"name": "Ramlethal Valentine", "slug": "ramlethal-valentine", "dlc": false, "sizeBytes": 310758, "sha256": "5813408468f34b3bb3559820c3f6435bc3884c389bc43e0ee2836e365aafaa88", "thumbSha256": "34926d98eda727e653d69d4dac3475b4ef08cb37e35875c2a2acf185e5d9b726"},
+    {"name": "Robo-Ky", "slug": "robo-ky", "dlc": true, "sizeBytes": 130184, "sha256": "d62151bacb6a6450952982bdf32df2574467ad206763eaf8d6ac7ffde29f579d", "thumbSha256": "69aabb68f00502f12d3103c3b4e85bad32014572ed2d0d44563fbf51883d4fc8"},
+    {"name": "Sin Kiske", "slug": "sin-kiske", "dlc": true, "sizeBytes": 259362, "sha256": "9088fefd061e8fac805b2b3a46dc941c7914593f67d03ebe669942a70cba8903", "thumbSha256": "68278c30def2ea041da635257db2975851c5467828705db1541c338be3032f4b"},
+    {"name": "Slayer", "slug": "slayer", "dlc": true, "sizeBytes": 746070, "sha256": "9518189eee566d6b7d6b9690a8f29eb93813df160ce231fb8548af16d3af6c42", "thumbSha256": "05fa0d6fa59a3b999902f0322ca83e65833e31b51027cd8a6908a5c4271ec9e2"},
+    {"name": "Sol Badguy", "slug": "sol-badguy", "dlc": false, "sizeBytes": 435058, "sha256": "cfee613b932f3729aaa7ae483fd8c64a6decde2310162a6575b7bc51a7544359", "thumbSha256": "ab1aec8be1f9653de195913b27d304fad09bae44ff67bb5f13082f4cd47a5598"},
+    {"name": "Testament", "slug": "testament", "dlc": true, "sizeBytes": 837052, "sha256": "237fac24b71b3c76dbe362322b4fb4a853d5dc04b2619df4df52f0222fb0d053", "thumbSha256": "343c0da06354b9de6f6913d8b45612be7531bba24b73e5005e00a52140a61edc"},
+    {"name": "Unika", "slug": "unika", "dlc": true, "sizeBytes": 515032, "sha256": "7a9fa8e25a5e29c85e6f4ff232c008e745cb10df7d2ccd13cca775bfe5225915", "thumbSha256": "82cb9c15e154f3789f215a23df55a4a4acc0872abb0a1737e35e8e8549634742"},
+    {"name": "Venom", "slug": "venom", "dlc": true, "sizeBytes": 182836, "sha256": "d00d3d4f8a489082259d578f81a058fdd7cf96a2a34db4e1c46851f9c04eacb6", "thumbSha256": "fc3b7e4bd075abe979fac3843e7492e95d3d57ddfefe6a04fab0b7dab093ff1c"},
+    {"name": "Zato-1", "slug": "zato-1", "dlc": false, "sizeBytes": 274498, "sha256": "c71ba20f53bfb2719b5ed0a93336a3795eb4536527d678efd576970a91efadd0", "thumbSha256": "ab5b92f05f171691a7ed27b6917faa01d43566a3c767cef7b4ff152c9b2b895f"}
+  ]
+}

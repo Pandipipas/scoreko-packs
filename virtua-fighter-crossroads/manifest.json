@@ -1,0 +1,17 @@
+{
+  "id": "virtua-fighter-crossroads",
+  "name": "Virtua Fighter Crossroads",
+  "gameVersion": "TBD",
+  "palette": {
+    "start": "#e6192e",
+    "end": "#0d1b3e"
+  },
+  "defaultPair": {
+    "left": "cielo-salinas",
+    "right": "stella-bridge"
+  },
+  "characters": [
+    {"name": "Cielo Salinas", "slug": "cielo-salinas", "dlc": false, "sizeBytes": 172728, "sha256": "e74a91495b6a62d810e262b8e818618b7b32604e449fb6a6e73e6a6d0a72cdd7", "thumbSha256": "5182b9abf037319671b1abe9234f0dce0d884f449439c0b9b5ebb6d2af143f0a"},
+    {"name": "Stella Bridge", "slug": "stella-bridge", "dlc": false, "sizeBytes": 245370, "sha256": "30b3b8426577975e999f51eb61aa6a76f4f155ca618ccfed08379dc0717b2952", "thumbSha256": "97e94b5fff634d223ee0702eb72a2761a9b97d14aa101833a8f734ec9c1a2b27"}
+  ]
+}
