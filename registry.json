@@ -17,10 +17,10 @@
     {
       "id": "avatar-legends-the-fighting-game",
       "name": "Avatar Legends: The Fighting Game",
-      "gameVersion": "4.5",
-      "totalSizeBytes": 663774,
+      "gameVersion": "5.0",
+      "totalSizeBytes": 718030,
       "logoPath": "avatar-legends-the-fighting-game/logo.webp",
-      "characterCount": 12,
+      "characterCount": 13,
       "palette": {
         "start": "#e86a17",
         "end": "#1b75bc"
