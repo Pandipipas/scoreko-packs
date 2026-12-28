@@ -28,8 +28,8 @@
     {"name": "Elena", "slug": "elena", "dlc": true, "sizeBytes": 454652, "sha256": "7bb3c257355ef0f7665b6d52301c132cbafc1a195c960ca63cd46164bd15b90a", "thumbSha256": "0cbd9f6e5785ed1705eef5ab4c14b2d73364e2eb312caef7f085b765581cd040"},
     {"name": "Guile", "slug": "guile", "dlc": false, "sizeBytes": 309638, "sha256": "d42e2d563988d74ac3870d405b0206cda862b8d45f3277dae69e60ccd0c274b5", "thumbSha256": "eb940c0ae53572025a660d1129cad7b9405589dc6f67e158b795a567717e398e"},
     {"name": "Ingrid", "slug": "ingrid", "dlc": true, "sizeBytes": 742610, "sha256": "bffad84f60a2238b1604b2521ca63cd06ea6f75a49f204d1cf75bb0619a56c7d", "thumbSha256": "391d3d6c138a148924a9e0a728b5a429b46894ff3d3d9618e35fb3e9e2f8ad8e"},
-    {"name": "JP", "slug": "jp", "dlc": false, "sizeBytes": 376562, "sha256": "eaac44270ffc8897e351ebc2ee58cac48f2a4eb43ccbd753ceb554b2866861da", "thumbSha256": "e7b3141cf2e8b84d0e88b43c582c808bf988ed39c60b1758c1c02de9dfa34276"},
     {"name": "Jamie", "slug": "jamie", "dlc": false, "sizeBytes": 649178, "sha256": "e3351efa55067e94ac41f3d251a2ac429f63b0cdb3bdaadede620661623b8932", "thumbSha256": "cc9d476abcf31e3e21c02d4354016e3ae4049edc8ecb4df9c9a20eb1da2c79ec"},
+    {"name": "JP", "slug": "jp", "dlc": false, "sizeBytes": 376562, "sha256": "eaac44270ffc8897e351ebc2ee58cac48f2a4eb43ccbd753ceb554b2866861da", "thumbSha256": "e7b3141cf2e8b84d0e88b43c582c808bf988ed39c60b1758c1c02de9dfa34276"},
     {"name": "Juri", "slug": "juri", "dlc": false, "sizeBytes": 337990, "sha256": "766646d155a66ffc00f5f805b92d43b2e10a9bb09490eed8c00f027b703ec219", "thumbSha256": "c154eb22b834a892e4db3a1cad10694a4867e939857d0efbf935b7e7d3eb169c"},
     {"name": "Ken", "slug": "ken", "dlc": false, "sizeBytes": 604934, "sha256": "c5551758d0b3543f3bf68193df5e16863a4651d1723d30bfa1e633fbddb42c1d", "thumbSha256": "f114009f3b5bea03fca2650ed0deeb2ffe024fbb3a4c799609192d40f844c1d0"},
     {"name": "Kimberly", "slug": "kimberly", "dlc": false, "sizeBytes": 758486, "sha256": "4b8f070d9a7fd36371a9db8150e1ccdbc10376d73727f793028588bed8707196", "thumbSha256": "fdff7f38bf0fb3f1d81398332408713c692071b153e6f32afbd9b8793f96a438"},
@@ -42,6 +42,7 @@
     {"name": "Ryu", "slug": "ryu", "dlc": false, "sizeBytes": 499724, "sha256": "9192065459fa9edc20f3100424908b97882e359cfe48598f23cfd564113c3eba", "thumbSha256": "ee9fdbac7342db3e25d459b8e510c6081c7a15e56e6fb1f7e242cadb0e9d8caa"},
     {"name": "Sagat", "slug": "sagat", "dlc": true, "sizeBytes": 719600, "sha256": "7c83d8caf95aa1728688dae40ed9b4fbc46f04ccaf6b8c889103af9fafe8620f", "thumbSha256": "aeb966b4a8a1513274218d5b89f56655b0fe3a60a14bd76f64685f3340da36cc"},
     {"name": "Terry", "slug": "terry", "dlc": true, "sizeBytes": 545270, "sha256": "622d7612f1e85ea1ceddedcc8c474b2cfdc5357957464bad63d9d56867bebb4b", "thumbSha256": "c2dfa29426be8131712da6039bf42ba74b16a3182007663181fc9c4d001293c6"},
+    {"name": "Tifa", "slug": "tifa", "dlc": true, "sizeBytes": 279584, "sha256": "ed89ad24b3edd7ba81c2c7863bb4f2c0088031bd7654112103416ab1d315591a", "thumbSha256": "89c6e6b35794f5ee3d045d555f20fdbb822e89a80976a35fa98b534dd059e01f"},
     {"name": "Yasmine", "slug": "yasmine", "dlc": true, "sizeBytes": 345512, "sha256": "8c7ecce3e54f9105120aae230e995d79473c31dd0e1bc56c3fe6a019b3e209b9", "thumbSha256": "471e89487be6f467c3f8aae258eb1a8872c8cb13b64ec296c2b6f617f1ba913f"},
     {"name": "Zangief", "slug": "zangief", "dlc": false, "sizeBytes": 385212, "sha256": "a6b4474466f4e30efc8acb35253f9bfebb6d285383c7f598ca7f4efbe7a33d8f", "thumbSha256": "9ade2529e6ba9db50ef7b858c3681c3dfd6b0c457f1169c4d965fabc9993ccfe"}
   ]
