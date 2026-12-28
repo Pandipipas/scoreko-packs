@@ -1,7 +1,7 @@
 {
   "id": "avatar-legends-the-fighting-game",
   "name": "Avatar Legends: The Fighting Game",
-  "gameVersion": "4.5",
+  "gameVersion": "5.0",
   "steamAppId": 2424420,
   "palette": {
     "start": "#e86a17",
@@ -21,6 +21,7 @@
     {"name": "Kyoshi", "slug": "kyoshi", "dlc": false, "sizeBytes": 68798, "sha256": "298c3a17bd996aa20f005ad66d99558e4561ecc3e2bad5385ca21df0c70b5abe", "thumbSha256": "45b654fbacb18391888f4037dd482bed20a72bea519d55f490dd4d122d2ad053"},
     {"name": "Nightmare Korra", "slug": "nightmare-korra", "dlc": false, "sizeBytes": 38116, "sha256": "73cce73e8dc0f64d184b0cf7d68feca120df718b09967c9b8af7119b88b38624", "thumbSha256": "c66d41c6d22fc24f0c6aa4d7846cf79096cd56150b8acdf1cd91b5d37c1a4410"},
     {"name": "Sokka", "slug": "sokka", "dlc": false, "sizeBytes": 62302, "sha256": "8eb1b99feb13b70ad81afb4dc6ee8daa0c1b2c2f5b39dfcfcd6e260dc2b4c9ca", "thumbSha256": "77182b8c6c2dce9a893f7625936115fa1423de0e04c4b13842be50c801fba7c8"},
+    {"name": "Tagah", "slug": "tagah", "dlc": true, "sizeBytes": 54256, "sha256": "0a1bc1e99a6c746071fd56d17ed986103325227fd109f3f8dfefb8fd9b35bf4a", "thumbSha256": "c5ceb52e4545c25322e99245981d49210f8ccd01f224c8991bd712f905496317"},
     {"name": "Toph Beifong", "slug": "toph-beifong", "dlc": false, "sizeBytes": 72324, "sha256": "dc1e34c459c96b14ce57822ae46ef7661085dd7fd196687985b54bd73e872502", "thumbSha256": "688e8400c787a31413cb8787176b9306bbd89e98275f5b37dbf30e7429b9e1f7"},
     {"name": "Zaheer", "slug": "zaheer", "dlc": false, "sizeBytes": 48040, "sha256": "fb350105d3be76d5714a7093328fc9ea794db451919a26245db561b0f0f3090d", "thumbSha256": "8b1d713f19cea6c5cb3cd87fd453dac2124a1541b74b9dbcbe0afbcd07422287"},
     {"name": "Zuko", "slug": "zuko", "dlc": false, "sizeBytes": 41858, "sha256": "078218bbb6536580255cbbacbcb307bf71cddca45936debd4627dd5f95e88904", "thumbSha256": "22bc590f7b106ea6c28c08ca19ad73497fe92d81c50702e45b13996f34f021ac"}
